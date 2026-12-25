@@ -1,11 +1,11 @@
 {
-  "version": "0.1.20",
-  "notes": "Срочный фикс: кнопка «Остановить» теперь работает сразу даже во время долгой shell-команды — раньше агент мог висеть до таймаута 300 секунд и не давал отправить следующее сообщение. Остановка убивает всё дерево процессов команды, следующее сообщение уходит сразу. Если провайдер замолчал посреди ответа, Clarion сам завершает запуск с понятной ошибкой вместо вечного «Работает».",
-  "pub_date": "2026-12-25T16:54:24Z",
+  "version": "0.1.21",
+  "notes": "Одобрение устройств удалено полностью: Clarion AI теперь работает сразу при первом запуске, без ожидания одобрения администратора. Баннер ожидания убран.",
+  "pub_date": "2026-12-25T18:54:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekhVVkVXeUFkYVNKajN3V0lXblhyWGVndndGU084eCtYa3dyN2ZIWWZSUW9GbEt5cHZEYytqWWo3M1o3VjU2TXVNek9jMVovM1ZxdEhjZDJTT2prNHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE3NjY0CWZpbGU6Q2xhcmlvbl8wLjEuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMApoN0RRUWNVdjdkcWhGOStUMkxNZnU4bDJ2dDUrdld6MjJSU2xjMXdGaDBWbEx5NkRSUm1PWmltTDZ0SkZSb0ovTDdNVGFWRnZEeWhuVzl1bDFEWitEdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekNIK3JjMWdRUFFQejdLa2xMUnhoTjIweUx1KzBkeUFXQUVUbWlIUmJrRXIzeHF4RWsxZnMvbm1QS1NYeEY4dWUzdzRXWE5sc1lqSzIvL1F0Y01sWFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI0ODkwCWZpbGU6Q2xhcmlvbl8wLjEuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMQpaMGhTRGxVb0hZV3NhLzBncS93TmZNL0F5RmtrREwyMVg5RkgwVG93U1NrN0lZdG1PTDNHUnRSTWJYVVZqUVlpaThFVi85VnhYM3UyYzA3M1hMc1NDZz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe"
     }
   }
 }
