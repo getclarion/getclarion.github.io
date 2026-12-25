@@ -3,214 +3,238 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clarion — AI-агент для Windows</title>
+<title>Clarion: AI-агент для Windows</title>
+<meta name="description" content="Clarion работает в твоих папках на Windows: читает и правит файлы, запускает команды, проверяет результат. Встроенный Clarion AI, регистрация и свои ключи не нужны.">
+<link rel="canonical" href="https://getclarion.github.io/">
 <link rel="icon" type="image/png" href="logo.png">
-<meta name="description" content="Clarion — AI-агент для Windows. Работает с файлами и терминалом на твоём компьютере. Clarion AI встроен, ключи не нужны.">
-<style>
-  :root{
-    --bg:#101012;--bg2:#161618;--surface:#1d1d20;--text:#f5f5f7;--muted:#a1a1a6;
-    --blue:#5b8cff;--light:#f5f5f7;--dark:#1d1d1f;--dark-muted:#6e6e73;
-  }
-  *{box-sizing:border-box;margin:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--text);overflow-x:hidden;
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
-    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-  a{color:inherit}
-  ::selection{background:var(--blue);color:#fff}
-
-  /* шапка */
-  header{position:fixed;inset:0 0 auto 0;z-index:10;height:52px;
-    background:rgba(16,16,18,.72);backdrop-filter:saturate(180%) blur(20px);
-    -webkit-backdrop-filter:saturate(180%) blur(20px)}
-  .nav{max-width:1024px;height:52px;margin:0 auto;padding:0 22px;
-    display:flex;align-items:center;gap:34px}
-  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:17px;font-weight:600;letter-spacing:-.01em}
-  .brand img{width:26px;height:26px;border-radius:7px;display:block}
-  .nav a.link{color:#d6d6da;text-decoration:none;font-size:13px}
-  .nav a.link:hover{color:#fff}
-  .nav .spacer{flex:1}
-  .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
-    background:var(--blue);color:#fff;font-weight:500;border-radius:980px;transition:background .2s}
-  .btn:hover{background:#4a7bf0}
-  .btn.small{height:30px;padding:0 15px;font-size:13px}
-  .btn.big{height:52px;padding:0 30px;font-size:17px}
-
-  section{padding:150px 22px}
-  .wrap{max-width:1024px;margin:0 auto;text-align:center}
-  .wide{max-width:1180px;margin:0 auto;text-align:center}
-  h1{font-size:clamp(56px,9vw,96px);line-height:1.02;font-weight:700;letter-spacing:-.035em}
-  h2{font-size:clamp(40px,6vw,64px);line-height:1.06;font-weight:700;letter-spacing:-.03em}
-  .sub{margin:26px auto 0;max-width:680px;font-size:clamp(19px,2.6vw,26px);
-    line-height:1.35;font-weight:500;color:var(--muted);letter-spacing:-.01em}
-  .sub b{color:var(--text);font-weight:600}
-  .cta{margin-top:38px;display:flex;flex-direction:column;align-items:center;gap:16px}
-  .meta{font-size:14px;color:var(--muted)}
-  .shot{display:block;width:100%;height:auto;border-radius:20px;
-    box-shadow:0 40px 100px rgba(0,0,0,.55)}
-  .hero{padding:170px 22px 0}
-  .hero .shot{margin-top:80px}
-  .eyebrow{font-size:19px;font-weight:600;color:var(--blue);margin-bottom:14px;letter-spacing:-.01em}
-
-  .lines{margin:44px auto 0;max-width:760px;display:grid;gap:10px;
-    font-size:clamp(19px,2.4vw,24px);line-height:1.4;font-weight:500;color:var(--muted)}
-  .lines b{color:var(--text);font-weight:600}
-  section .shot{margin-top:70px}
-
-  /* светлая секция */
-  .light{background:var(--light);color:var(--dark)}
-  .light .sub{color:var(--dark-muted)}
-  .light .sub b{color:var(--dark)}
-  .models{margin:70px auto 0;max-width:880px;display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left}
-  .model{background:#fff;border-radius:24px;padding:44px 40px}
-  .model .name{font-size:32px;font-weight:700;letter-spacing:-.02em}
-  .model .name span{color:var(--blue)}
-  .model p{margin-top:14px;font-size:18px;line-height:1.45;color:var(--dark-muted);font-weight:500}
-
-  .duo{margin-top:70px;display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:start}
-  .duo .shot{margin-top:0}
-  .duo figcaption{margin-top:18px;font-size:15px;color:var(--muted);font-weight:500}
-
-  .final{padding:170px 22px 150px}
-  .final img.logo{width:96px;height:96px;border-radius:24px;margin-bottom:36px}
-
-  footer{padding:34px 22px 44px;background:var(--bg2);color:var(--muted);font-size:13px}
-  .foot{max-width:1024px;margin:0 auto;display:flex;gap:26px;flex-wrap:wrap;align-items:center}
-  .foot .spacer{flex:1}
-  .foot a{color:var(--muted);text-decoration:none}
-  .foot a:hover{color:var(--text)}
-
-  .reveal{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.6,.2,1)}
-  .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .reveal{opacity:1;transform:none;transition:none}
-  }
-  @media (max-width:760px){
-    .nav{gap:20px}
-    .nav a.link{display:none}
-    section{padding:96px 20px}
-    .hero{padding:130px 20px 0}
-    .hero .shot{margin-top:56px;border-radius:14px}
-    .shot{border-radius:14px}
-    section .shot{margin-top:48px}
-    .models{grid-template-columns:1fr}
-    .model{padding:34px 28px}
-    .duo{grid-template-columns:1fr}
-    .final{padding:110px 20px 100px}
-  }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clarion: AI-агент для Windows">
+<meta property="og:description" content="Пишешь задачу обычными словами. Clarion делает её на твоём компьютере и показывает каждый шаг.">
+<meta property="og:url" content="https://getclarion.github.io/">
+<meta property="og:image" content="https://getclarion.github.io/shots/hero.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 
 <header>
   <nav class="nav">
-    <a class="brand" href="#"><img src="logo.png" alt="" width="26" height="26">Clarion</a>
-    <a class="link" href="#agent">Агент</a>
-    <a class="link" href="#ai">Clarion AI</a>
-    <a class="link" href="#control">Контроль</a>
+    <a class="brand" href="./"><img src="logo.png" alt="" width="24" height="24">Clarion</a>
+    <a class="link hide-sm" href="#how">Как работает</a>
+    <a class="link hide-sm" href="#control">Контроль</a>
+    <a class="link" href="changelog.html">Что нового</a>
     <a class="link" href="status.html">Статус</a>
     <span class="spacer"></span>
-    <a class="btn small" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать</a>
+    <a class="btn small" href="#download">Скачать</a>
   </nav>
 </header>
 
+<main>
+
 <section class="hero">
-  <div class="wrap reveal">
-    <h1>Clarion</h1>
-    <p class="sub">AI-агент для Windows.<br>Работает на твоём компьютере — <b>с файлами, терминалом и программами.</b></p>
-    <div class="cta">
-      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать для Windows</a>
-      <p class="meta">v0.1.21 · 4 МБ · Windows 10/11 · бесплатно</p>
-      <p class="meta">Не качается? <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.21_x64-setup.exe">Зеркало загрузки</a></p>
-    </div>
+  <p class="kicker"><img src="logo.png" alt="" width="28" height="28">Clarion для Windows</p>
+  <h1>AI-агент, который работает<br>в твоих папках</h1>
+  <p class="lead">Пишешь задачу обычными словами. Clarion читает файлы, правит код,
+    запускает команды в терминале и проверяет результат. <b>Перед важным действием
+    он спрашивает разрешение</b>, а каждый шаг виден в журнале работы.</p>
+  <div class="cta">
+    <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать для Windows</a>
+    <a class="btn big ghost" href="#how">Как это работает</a>
   </div>
-  <div class="wide reveal">
-    <img class="shot" src="shots/hero.png" width="1920" height="1032" alt="Clarion: новый диалог, «Чем займёмся сегодня?»">
-  </div>
+  <p class="meta">Версия 0.1.21 · установщик 4,9 МБ · Windows 10/11 (64-бит) · бесплатно</p>
+  <figure>
+    <img src="shots/hero.png" width="1920" height="1032"
+      alt="Окно Clarion: список диалогов слева, новый диалог по центру">
+    <figcaption>Главное окно Clarion. Слева диалоги, внизу поле задачи и выбранная папка.</figcaption>
+  </figure>
 </section>
 
-<section id="agent">
-  <div class="wrap reveal">
-    <p class="eyebrow">Агент</p>
-    <h2>Не чат.<br>Агент.</h2>
-    <div class="lines">
-      <p>Скажи, что нужно сделать. <b>Clarion сделает.</b></p>
-      <p>Читает и правит файлы. Выполняет команды.<br>Проверяет результат и показывает каждый шаг.</p>
+<section id="tasks">
+  <h2>Что ему поручают</h2>
+  <p class="body">Clarion полезен там, где ответом должен быть не текст, а сделанная работа
+    на компьютере. Несколько типичных задач:</p>
+  <div class="examples">
+    <div class="example">
+      <p class="task">«Сборка падает, найди причину и почини»</p>
+      <p>Запустит сборку, прочитает ошибку и код вокруг неё, внесёт правку и соберёт ещё раз.</p>
+    </div>
+    <div class="example">
+      <p class="task">«Разложи загрузки по папкам и убери дубли»</p>
+      <p>Посмотрит содержимое, предложит план и выполнит его после твоего подтверждения.</p>
+    </div>
+    <div class="example">
+      <p class="task">«Напиши скрипт, который переименовывает фото по дате»</p>
+      <p>Напишет, запустит на тестовых файлах и покажет результат, а не только код.</p>
+    </div>
+    <div class="example">
+      <p class="task">«Объясни, как устроен этот проект»</p>
+      <p>Прочитает структуру и ключевые файлы проекта и ответит по факту, а не по названию папки.</p>
     </div>
   </div>
-  <div class="wide reveal">
-    <img class="shot" src="shots/agent-work.png" width="1180" height="800" loading="lazy"
-         alt="Clarion выполняет проверки на компьютере: shell-команды и их результаты">
-  </div>
+  <figure>
+    <img src="shots/agent-work.png" width="1180" height="800" loading="lazy"
+      alt="Clarion выполняет команды в терминале и показывает их вывод">
+    <figcaption>Журнал работы: команды, их вывод и промежуточные выводы агента по ходу задачи.</figcaption>
+  </figure>
 </section>
 
-<section class="light" id="ai">
-  <div class="wrap reveal">
-    <p class="eyebrow">Clarion AI</p>
-    <h2>Встроен.<br>Ключи не нужны.</h2>
-    <p class="sub">Скачал — и пользуешься. <b>Никаких регистраций и своих API-ключей.</b> Модели обновляются сами, вместе с приложением.</p>
-    <div class="models">
-      <div class="model">
-        <p class="name">clarion<span>-fast</span></p>
-        <p>Быстрый. На каждый день: вопросы, код, файлы, рутина.</p>
-      </div>
-      <div class="model">
-        <p class="name">clarion<span>-30b-a3b</span></p>
-        <p>Больше и умнее. Для задач, где надо подумать подольше.</p>
-      </div>
+<section id="how">
+  <h2>Как это работает</h2>
+  <div class="steps">
+    <div class="step">
+      <p class="num">01</p>
+      <h3>Выбираешь папку</h3>
+      <p>Агент работает в выбранной папке проекта. Файлы вне её он без спроса не трогает.</p>
+    </div>
+    <div class="step">
+      <p class="num">02</p>
+      <h3>Пишешь задачу</h3>
+      <p>Обычными словами, как человеку. Можно приложить картинку или файл, упомянуть файл через @.</p>
+    </div>
+    <div class="step">
+      <p class="num">03</p>
+      <h3>Подтверждаешь важное</h3>
+      <p>Запись файла показывается как diff, команда показывается целиком. Разрешить или отклонить решаешь ты.</p>
+    </div>
+    <div class="step">
+      <p class="num">04</p>
+      <h3>Проверяешь результат</h3>
+      <p>В журнале видно, что было сделано и что ответили команды. Перед записью файла делается резервная копия.</p>
     </div>
   </div>
 </section>
 
 <section id="control">
-  <div class="wrap reveal">
-    <p class="eyebrow">Контроль</p>
-    <h2>Ты решаешь,<br>что можно.</h2>
-    <p class="sub">Спрашивает каждое действие. Или только важное. <b>Или не спрашивает вообще.</b> Инструменты агента включаются и выключаются по одному.</p>
-  </div>
-  <div class="wide duo reveal">
-    <figure>
-      <img class="shot" src="shots/settings.png" width="884" height="724" loading="lazy"
-           alt="Настройки Clarion: подтверждение действий и инструменты агента">
-      <figcaption>Настройки агента и его инструменты</figcaption>
-    </figure>
-    <figure>
-      <img class="shot" src="shots/modes.png" width="500" height="232" loading="lazy"
-           alt="Режимы подтверждения: спрашивает, авто, без ограничений">
-      <figcaption>Режим — в один клик, прямо в чате</figcaption>
-    </figure>
-  </div>
+  <h2>Контроль остаётся у тебя</h2>
+  <p class="body">Агент, который может запускать команды, обязан спрашивать. В Clarion три режима
+    подтверждения, переключаются прямо в чате. Отдельно каждый инструмент можно выключить совсем.</p>
+  <table>
+    <tr><th>Режим</th><th>Что происходит</th></tr>
+    <tr>
+      <td>Спрашивает</td>
+      <td>Каждая запись файла, команда и запуск программы ждут твоего разрешения. Режим по умолчанию.</td>
+    </tr>
+    <tr>
+      <td>Авто</td>
+      <td>Обратимые действия, например запись файла с резервной копией, выполняются сами. Команды всё равно спрашивают.</td>
+    </tr>
+    <tr>
+      <td>Без ограничений</td>
+      <td>Ничего не спрашивает. Быстро, но ответственность за результат полностью на тебе.</td>
+    </tr>
+  </table>
+  <figure>
+    <img src="shots/settings.png" width="884" height="724" loading="lazy"
+      alt="Настройки Clarion: режимы подтверждения и список инструментов агента">
+    <figcaption>Настройки агента: режим подтверждения и инструменты, каждый со своим переключателем.</figcaption>
+  </figure>
 </section>
 
-<section class="final">
-  <div class="wrap reveal">
-    <img class="logo" src="logo.png" alt="" width="96" height="96">
-    <h2>Чем займёмся сегодня?</h2>
-    <div class="cta">
-      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать Clarion</a>
-      <p class="meta">v0.1.21 · 4 МБ · Windows 10/11 · бесплатно</p>
-      <p class="meta">Не качается? <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.21_x64-setup.exe">Зеркало загрузки</a></p>
+<section id="ai">
+  <h2>Модели: встроенные или свои</h2>
+  <div class="two">
+    <div>
+      <h3>Clarion AI уже внутри</h3>
+      <p>Регистрация не нужна и свои API-ключи не нужны. При первом запуске приложение само
+        регистрирует устройство на сервере Clarion AI и получает доступ к моделям.
+        Список моделей обновляется с сервера, переустанавливать приложение ради новой модели не надо.</p>
+      <p>Доступ бесплатный, но <b>с лимитами</b>: сервер общий, поэтому скорость и объём
+        запросов ограничены. Текущее состояние сервера видно на <a href="status.html">странице статуса</a>.</p>
+    </div>
+    <div>
+      <h3>Свои провайдеры тоже можно</h3>
+      <p>Если у тебя есть свой ключ или локальная модель, подключи их в настройках:
+        поддерживаются <b>Ollama</b> и любой <b>OpenAI-совместимый API</b>.</p>
+      <p>Ключи своих провайдеров хранятся в диспетчере учётных данных Windows,
+        а не в файле настроек. Запросы к своему провайдеру идут напрямую, минуя сервер Clarion AI.</p>
     </div>
   </div>
 </section>
 
+<section id="download">
+  <h2>Скачать Clarion</h2>
+  <div class="download">
+    <div class="row">
+      <p class="file">Clarion_0.1.21_x64-setup.exe
+        <span>Версия 0.1.21 · 4,9 МБ · Windows 10/11, 64-бит</span></p>
+      <span class="spacer"></span>
+      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать</a>
+    </div>
+    <p class="hash">SHA-256: <span id="sha">e4377c1cdbcbccbcb6d3f92cb640f9118867b518f52b296d0bbb2df7c854f9d1</span><button type="button" id="copy-sha">Копировать</button></p>
+  </div>
+  <p class="note">Не скачивается с этой страницы? Есть
+    <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.21_x64-setup.exe">зеркало загрузки</a>,
+    файл там тот же, контрольная сумма совпадает.</p>
+  <p class="note">Установщик пока без цифровой подписи, поэтому Windows SmartScreen может показать
+    предупреждение о неизвестном издателе. Это ожидаемо для нового приложения. Если сомневаешься,
+    сверь SHA-256 скачанного файла с суммой выше.</p>
+  <p class="note">Обновления приложение проверяет само при запуске и предлагает установить новую версию.
+    Что изменилось в последних версиях, написано на странице <a href="changelog.html">«Что нового»</a>.</p>
+</section>
+
+<section id="faq">
+  <h2>Частые вопросы</h2>
+  <details>
+    <summary>Нужна ли регистрация или свой API-ключ?</summary>
+    <p>Нет. Встроенный Clarion AI работает сразу после установки: приложение само регистрирует
+      устройство и получает доступ к моделям. Свои ключи нужны только если хочешь подключить
+      собственного провайдера.</p>
+  </details>
+  <details>
+    <summary>Где хранятся мои диалоги и файлы?</summary>
+    <p>Диалоги и настройки хранятся на твоём компьютере. На сервер Clarion AI уходит текст запроса
+      и тот контекст, который нужен модели для ответа, включая содержимое файлов, которые агент
+      прочитал по задаче. Подробно это расписано в <a href="privacy.html">политике конфиденциальности</a>.</p>
+  </details>
+  <details>
+    <summary>Clarion может удалить или испортить мои файлы?</summary>
+    <p>В режиме «Спрашивает» каждая запись файла и каждая команда ждут твоего разрешения,
+      а перед записью делается резервная копия. Риск появляется в режиме «Без ограничений»
+      и когда ты разрешаешь действие, не посмотрев diff или команду. Поэтому режим по умолчанию
+      спрашивает всё.</p>
+  </details>
+  <details>
+    <summary>Это правда бесплатно? В чём подвох?</summary>
+    <p>Приложение и встроенный Clarion AI бесплатные. Подвох в лимитах: модели работают на общем
+      сервере, поэтому есть ограничения по числу и объёму запросов, а в часы нагрузки ответы могут
+      быть медленнее. Если лимитов мало, подключи своего провайдера со своим ключом.</p>
+  </details>
+  <details>
+    <summary>Есть версии для macOS или Linux?</summary>
+    <p>Пока нет, только Windows 10 и 11, 64-бит.</p>
+  </details>
+  <details>
+    <summary>Нашёл ошибку или есть идея. Куда писать?</summary>
+    <p>В <a href="https://github.com/getclarion/getclarion.github.io/issues">issues на GitHub</a>.
+      Опиши, что делал, что ожидал и что получилось. Скриншот окна обычно помогает быстрее всего.</p>
+  </details>
+</section>
+
+</main>
+
 <footer>
   <div class="foot">
-    <span>Clarion v0.1.21</span>
-    <span>Windows 10/11</span>
+    <span>© 2026 Clarion</span>
+    <span>Версия 0.1.21</span>
     <span class="spacer"></span>
-    <a href="status.html">Статус Clarion AI</a>
+    <a href="changelog.html">Что нового</a>
+    <a href="status.html">Статус</a>
+    <a href="privacy.html">Конфиденциальность</a>
+    <a href="terms.html">Условия использования</a>
+    <a href="https://github.com/getclarion/getclarion.github.io/issues">Поддержка</a>
   </div>
 </footer>
 
 <script>
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  document.getElementById('copy-sha').addEventListener('click', function () {
+    var btn = this;
+    var text = document.getElementById('sha').textContent.trim();
+    function done() { btn.textContent = 'Скопировано'; setTimeout(function () { btn.textContent = 'Копировать'; }, 2000); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { btn.textContent = 'Не вышло'; });
+    } else {
+      btn.textContent = 'Не вышло';
+    }
+  });
 </script>
 </body>
 </html>

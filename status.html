@@ -3,72 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Статус Clarion AI</title>
+<title>Статус Clarion AI: Clarion</title>
 <link rel="icon" type="image/png" href="logo.png">
 <meta name="description" content="Текущий статус сервера Clarion AI и последняя версия приложения.">
-<style>
-  :root{--bg:#101012;--bg2:#161618;--surface:#1d1d20;--text:#f5f5f7;--muted:#a1a1a6;
-    --blue:#5b8cff;--green:#3fb96f;--amber:#e0a63f;--red:#e5534b}
-  *{box-sizing:border-box;margin:0}
-  body{background:var(--bg);color:var(--text);min-height:100vh;
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
-    -webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  header{height:52px;background:rgba(16,16,18,.72)}
-  .nav{max-width:1024px;height:52px;margin:0 auto;padding:0 22px;
-    display:flex;align-items:center;gap:34px}
-  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:17px;font-weight:600}
-  .brand img{width:26px;height:26px;border-radius:7px;display:block}
-  .nav a.link{color:#d6d6da;text-decoration:none;font-size:13px}
-  .nav .spacer{flex:1}
-  .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
-    background:var(--blue);color:#fff;font-weight:500;border-radius:980px}
-  .btn.small{height:30px;padding:0 15px;font-size:13px}
-  main{max-width:680px;margin:0 auto;padding:80px 22px 60px}
-  h1{font-size:clamp(36px,6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
-  .card{background:var(--surface);border-radius:20px;padding:28px;margin-top:36px}
-  .state{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:600}
-  .dot{width:12px;height:12px;border-radius:50%;background:var(--muted);flex:none}
-  .dot.ok{background:var(--green)} .dot.maintenance{background:var(--amber)}
-  .dot.degraded{background:var(--amber)} .dot.down{background:var(--red)}
-  .announcement{margin-top:14px;color:var(--amber);font-size:15px;line-height:1.45}
-  .rows{margin-top:22px;display:grid;gap:12px;font-size:15px}
-  .row{display:flex;justify-content:space-between;gap:20px}
-  .row .k{color:var(--muted)} .row .v{font-weight:500;text-align:right}
-  .links{margin-top:26px;display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
-  .links a{color:var(--blue);text-decoration:none}
-  .checked{margin-top:18px;color:var(--muted);font-size:13px}
-  footer{padding:34px 22px 44px;color:var(--muted);font-size:13px;text-align:center}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header>
   <nav class="nav">
-    <a class="brand" href="./"><img src="logo.png" alt="" width="26" height="26">Clarion</a>
+    <a class="brand" href="./"><img src="logo.png" alt="" width="24" height="24">Clarion</a>
+    <a class="link hide-sm" href="./#how">Как работает</a>
+    <a class="link hide-sm" href="./#control">Контроль</a>
+    <a class="link" href="changelog.html">Что нового</a>
+    <a class="link current" href="status.html">Статус</a>
     <span class="spacer"></span>
-    <a class="link" href="./">Главная</a>
-    <a class="btn small" id="nav-download" href="https://getclarion.github.io/updates/Clarion_0.1.19_x64-setup.exe">Скачать</a>
+    <a class="btn small" id="nav-download" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать</a>
   </nav>
 </header>
 
 <main>
+<div class="page">
   <h1>Статус Clarion AI</h1>
-  <div class="card">
+  <div class="status-card">
     <div class="state"><span class="dot" id="dot"></span><span id="state-label">Проверяем…</span></div>
     <p class="announcement" id="announcement" hidden></p>
     <div class="rows">
-      <div class="row"><span class="k">Сервер</span><span class="v" id="server-version">—</span></div>
-      <div class="row"><span class="k">Приложение</span><span class="v" id="app-version">—</span></div>
+      <div class="rowline"><span class="k">Сервер</span><span class="v" id="server-version">–</span></div>
+      <div class="rowline"><span class="k">Приложение</span><span class="v" id="app-version">–</span></div>
     </div>
-    <div class="links">
-      <a id="download" href="https://getclarion.github.io/updates/Clarion_0.1.19_x64-setup.exe">Скачать Clarion</a>
-      <a id="download-mirror" href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.19_x64-setup.exe">Зеркало загрузки</a>
+    <div class="status-links">
+      <a id="download" href="https://getclarion.github.io/updates/Clarion_0.1.21_x64-setup.exe">Скачать Clarion</a>
+      <a id="download-mirror" href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.21_x64-setup.exe">Зеркало загрузки</a>
     </div>
     <p class="checked" id="checked">Проверка…</p>
   </div>
+</div>
 </main>
 
-<footer>Страница обновляется сама раз в минуту.</footer>
+<footer>
+  <div class="foot">
+    <span>© 2026 Clarion</span>
+    <span>Страница обновляется сама раз в минуту</span>
+    <span class="spacer"></span>
+    <a href="changelog.html">Что нового</a>
+    <a href="privacy.html">Конфиденциальность</a>
+    <a href="terms.html">Условия использования</a>
+    <a href="https://github.com/getclarion/getclarion.github.io/issues">Поддержка</a>
+  </div>
+</footer>
 
 <script>
   var CLARION_BASE = "https://clarion.apps.bot-hosting.cloud";
@@ -119,9 +101,9 @@
     document.getElementById("dot").className = "dot " + result.state;
     document.getElementById("state-label").textContent = result.label;
     document.getElementById("server-version").textContent =
-      result.serverVersion ? "v" + result.serverVersion : "—";
+      result.serverVersion ? "v" + result.serverVersion : "–";
     document.getElementById("app-version").textContent =
-      result.appVersion ? "v" + result.appVersion : "—";
+      result.appVersion ? "v" + result.appVersion : "–";
     var ann = document.getElementById("announcement");
     if (result.announcement) { ann.textContent = result.announcement; ann.hidden = false; }
     else { ann.hidden = true; }
