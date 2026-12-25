@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Статус Clarion AI</title>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Текущий статус сервера Clarion AI и последняя версия приложения.">
+<style>
+  :root{--bg:#101012;--bg2:#161618;--surface:#1d1d20;--text:#f5f5f7;--muted:#a1a1a6;
+    --blue:#5b8cff;--green:#3fb96f;--amber:#e0a63f;--red:#e5534b}
+  *{box-sizing:border-box;margin:0}
+  body{background:var(--bg);color:var(--text);min-height:100vh;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  header{height:52px;background:rgba(16,16,18,.72)}
+  .nav{max-width:1024px;height:52px;margin:0 auto;padding:0 22px;
+    display:flex;align-items:center;gap:34px}
+  .brand{display:flex;align-items:center;gap:9px;text-decoration:none;font-size:17px;font-weight:600}
+  .brand img{width:26px;height:26px;border-radius:7px;display:block}
+  .nav a.link{color:#d6d6da;text-decoration:none;font-size:13px}
+  .nav .spacer{flex:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+    background:var(--blue);color:#fff;font-weight:500;border-radius:980px}
+  .btn.small{height:30px;padding:0 15px;font-size:13px}
+  main{max-width:680px;margin:0 auto;padding:80px 22px 60px}
+  h1{font-size:clamp(36px,6vw,52px);line-height:1.08;font-weight:700;letter-spacing:-.03em}
+  .card{background:var(--surface);border-radius:20px;padding:28px;margin-top:36px}
+  .state{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:600}
+  .dot{width:12px;height:12px;border-radius:50%;background:var(--muted);flex:none}
+  .dot.ok{background:var(--green)} .dot.maintenance{background:var(--amber)}
+  .dot.degraded{background:var(--amber)} .dot.down{background:var(--red)}
+  .announcement{margin-top:14px;color:var(--amber);font-size:15px;line-height:1.45}
+  .rows{margin-top:22px;display:grid;gap:12px;font-size:15px}
+  .row{display:flex;justify-content:space-between;gap:20px}
+  .row .k{color:var(--muted)} .row .v{font-weight:500;text-align:right}
+  .links{margin-top:26px;display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+  .links a{color:var(--blue);text-decoration:none}
+  .checked{margin-top:18px;color:var(--muted);font-size:13px}
+  footer{padding:34px 22px 44px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a class="brand" href="./"><img src="logo.png" alt="" width="26" height="26">Clarion</a>
+    <span class="spacer"></span>
+    <a class="link" href="./">Главная</a>
+    <a class="btn small" id="nav-download" href="https://getclarion.github.io/updates/Clarion_0.1.19_x64-setup.exe">Скачать</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Статус Clarion AI</h1>
+  <div class="card">
+    <div class="state"><span class="dot" id="dot"></span><span id="state-label">Проверяем…</span></div>
+    <p class="announcement" id="announcement" hidden></p>
+    <div class="rows">
+      <div class="row"><span class="k">Сервер</span><span class="v" id="server-version">—</span></div>
+      <div class="row"><span class="k">Приложение</span><span class="v" id="app-version">—</span></div>
+    </div>
+    <div class="links">
+      <a id="download" href="https://getclarion.github.io/updates/Clarion_0.1.19_x64-setup.exe">Скачать Clarion</a>
+      <a id="download-mirror" href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.19_x64-setup.exe">Зеркало загрузки</a>
+    </div>
+    <p class="checked" id="checked">Проверка…</p>
+  </div>
+</main>
+
+<footer>Страница обновляется сама раз в минуту.</footer>
+
+<script>
+  var CLARION_BASE = "https://clarion.apps.bot-hosting.cloud";
+  var MIRROR_BASE = "https://getclarion.github.io";
+
+  // Pure state logic (also exercised by the ops test in Node):
+  // health/pub are parsed JSON or null when the fetch failed.
+  function clarionClassify(health, pub) {
+    var healthOk = !!health && (health.ok === true ||
+      ["ok", "healthy", "up"].indexOf(String(health.status || "").toLowerCase()) >= 0);
+    var maintenance = !!((pub && pub.maintenance) || (health && health.maintenance) ||
+      (pub && String(pub.status || "").toLowerCase() === "maintenance"));
+    var quota = (pub && pub.quota_warning) || null;
+    var state, label;
+    if (!healthOk && !pub)      { state = "down";        label = "Недоступен"; }
+    else if (maintenance)       { state = "maintenance"; label = "Обслуживание"; }
+    else if (!healthOk || quota ||
+             (pub && ["ok","healthy","up","operational"].indexOf(
+                String(pub.status || "ok").toLowerCase()) < 0))
+                                { state = "degraded";    label = "Проблемы"; }
+    else                        { state = "ok";          label = "Работает"; }
+    return {
+      state: state, label: label,
+      serverVersion: (pub && pub.server_version) || (health && (health.version || health.server_version)) || null,
+      appVersion: (pub && pub.app && pub.app.latest_version) || null,
+      downloadUrl: (pub && pub.app && (pub.app.mirror_url || pub.app.download_url)) || null,
+      mirrorUrl: (pub && pub.app && pub.app.download_url) || null,
+      announcement: (pub && pub.announcement) || quota || null
+    };
+  }
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = { clarionClassify: clarionClassify };
+  }
+
+  function fetchJson(url, timeoutMs) {
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl && setTimeout(function () { ctrl.abort(); }, timeoutMs);
+    return fetch(url, { signal: ctrl ? ctrl.signal : undefined, cache: "no-store" })
+      .then(function (r) { if (timer) clearTimeout(timer); return r.ok ? r.json() : null; })
+      .catch(function () { if (timer) clearTimeout(timer); return null; });
+  }
+
+  function render(result) {
+    document.getElementById("dot").className = "dot " + result.state;
+    document.getElementById("state-label").textContent = result.label;
+    document.getElementById("server-version").textContent =
+      result.serverVersion ? "v" + result.serverVersion : "—";
+    document.getElementById("app-version").textContent =
+      result.appVersion ? "v" + result.appVersion : "—";
+    var ann = document.getElementById("announcement");
+    if (result.announcement) { ann.textContent = result.announcement; ann.hidden = false; }
+    else { ann.hidden = true; }
+    if (result.downloadUrl) {
+      document.getElementById("download").href = result.downloadUrl;
+      document.getElementById("nav-download").href = result.downloadUrl;
+    }
+    if (result.mirrorUrl) {
+      document.getElementById("download-mirror").href = result.mirrorUrl;
+    }
+    document.getElementById("checked").textContent =
+      "Проверено: " + new Date().toLocaleTimeString("ru-RU");
+  }
+
+  function refresh() {
+    Promise.all([
+      fetchJson(CLARION_BASE + "/health", 8000),
+      fetchJson(CLARION_BASE + "/api/public/status", 8000)
+    ]).then(function (r) {
+      var result = clarionClassify(r[0], r[1]);
+      if (result.state === "down") {
+        // Server unreachable: fall back to the mirror status file so the
+        // page can still show versions and a working download link.
+        return fetchJson(MIRROR_BASE + "/status.json", 8000).then(function (mirror) {
+          if (mirror) {
+            var m = clarionClassify(null, mirror);
+            result.appVersion = result.appVersion || m.appVersion;
+            result.downloadUrl = result.downloadUrl || m.downloadUrl;
+            result.mirrorUrl = result.mirrorUrl || m.mirrorUrl;
+            result.announcement = result.announcement || m.announcement;
+          }
+          render(result);
+        });
+      }
+      render(result);
+    });
+  }
+
+  if (typeof document !== "undefined") {
+    refresh();
+    setInterval(refresh, 60000);
+  }
+</script>
+</body>
+</html>
