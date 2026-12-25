@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarion — AI-агент для Windows</title>
+<link rel="icon" type="image/png" href="logo.png">
+<meta name="description" content="Clarion — десктопный AI-агент для Windows со встроенным Clarion AI.">
+<style>
+  :root{
+    --bg:#121214;--surface:#1a1a1d;--surface-2:#212124;--surface-3:#2c2c30;
+    --text:#d3d3d9;--muted:#93939c;--white:#e9e9ed;--line:rgba(255,255,255,.06);
+    --ok:#7cc79c;--r:12px;--rc:8px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);overflow-x:hidden;
+    font-family:"Inter Variable",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:15px;line-height:1.55;font-weight:450;-webkit-font-smoothing:subpixel-antialiased}
+  .glow{position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:900px;height:560px;
+    background:radial-gradient(ellipse at center,rgba(255,255,255,.07),transparent 65%);pointer-events:none}
+  .wrap{position:relative;max-width:1060px;margin:0 auto;padding:0 24px}
+  nav{display:flex;align-items:center;gap:10px;height:64px}
+  .logo{width:28px;height:28px;border-radius:8px;background:var(--surface-2);
+    display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:700;font-size:14px}
+  .brand{font-weight:600;color:var(--white);font-size:15px}
+  nav .spacer{flex:1}
+  .nav-link{color:var(--muted);text-decoration:none;font-size:13.5px;margin-right:22px}
+  .nav-link:hover{color:var(--text)}
+  .btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 18px;border-radius:var(--rc);
+    background:var(--white);color:var(--bg);font-size:13.5px;font-weight:600;text-decoration:none;transition:background 120ms}
+  .btn:hover{background:#c9c9d0}
+  .btn.big{height:46px;padding:0 26px;font-size:15px}
+  .hero{text-align:center;padding:84px 0 56px}
+  .badge{display:inline-flex;align-items:center;gap:7px;background:var(--surface);
+    border:1px solid var(--line);border-radius:999px;padding:4px 12px;
+    color:var(--muted);font-size:12.5px;margin-bottom:26px}
+  .badge i{width:6px;height:6px;border-radius:50%;background:var(--ok);display:block}
+  h1{margin:0 auto 18px;max-width:720px;font-size:56px;line-height:1.08;font-weight:650;
+    color:var(--white);letter-spacing:-.025em}
+  .lead{margin:0 auto 34px;max-width:540px;color:var(--muted);font-size:17px}
+  .meta{margin-top:16px;color:var(--muted);font-size:13px}
+  /* app window mock */
+  .window{margin:24px auto 0;max-width:920px;background:var(--surface);
+    border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:left;
+    box-shadow:0 40px 90px rgba(0,0,0,.5)}
+  .titlebar{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;
+    border-bottom:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .titlebar .dots{margin-left:auto;display:flex;gap:16px;color:var(--muted)}
+  .app{display:grid;grid-template-columns:210px 1fr;min-height:380px}
+  .side{border-right:1px solid var(--line);padding:14px 10px;display:flex;flex-direction:column;gap:2px}
+  .side .new{background:var(--surface-2);color:var(--text);border-radius:7px;
+    padding:7px 10px;font-size:13px;margin-bottom:10px}
+  .side a{color:var(--muted);text-decoration:none;font-size:13px;padding:6px 10px;border-radius:7px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .side a.on{background:var(--surface-2);color:var(--text)}
+  .side .foot{margin-top:auto;color:var(--muted);font-size:13px;padding:6px 10px}
+  .chat{padding:26px 30px;display:flex;flex-direction:column}
+  .msg-user{align-self:flex-end;background:var(--surface-2);color:var(--text);
+    border-radius:12px;padding:10px 14px;font-size:14px;max-width:75%}
+  .msg-ai{margin-top:20px;font-size:14px;color:var(--text);max-width:88%}
+  .work{margin-top:14px;color:var(--muted);font-size:12.5px;display:flex;flex-direction:column;gap:6px}
+  .work span{display:flex;align-items:center;gap:8px}
+  .work i{width:14px;height:14px;border-radius:4px;background:var(--surface-2);display:block;flex:none}
+  .composer{margin-top:auto;border:1px solid var(--line);border-radius:12px;
+    padding:12px 14px;color:var(--muted);font-size:14px;background:var(--bg)}
+  .composer .row{display:flex;align-items:center;gap:8px;margin-top:12px}
+  .chip{background:var(--surface-2);color:var(--muted);border-radius:999px;
+    padding:3px 10px;font-size:12px}
+  .send{margin-left:auto;width:30px;height:30px;border-radius:50%;background:var(--white);
+    color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:15px}
+  .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:64px 0 8px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .card h2{margin:0 0 7px;font-size:14.5px;font-weight:600;color:var(--white)}
+  .card p{margin:0;color:var(--muted);font-size:13.5px}
+  .cta{text-align:center;padding:72px 0 80px}
+  .cta h2{margin:0 0 26px;font-size:30px;font-weight:650;color:var(--white);letter-spacing:-.02em}
+  footer{display:flex;gap:18px;align-items:center;padding:22px 0 30px;
+    border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--text)}
+  footer .spacer{flex:1}
+  @media(max-width:760px){
+    h1{font-size:38px}.hero{padding:56px 0 40px}
+    .app{grid-template-columns:1fr}.side{display:none}
+    .features{grid-template-columns:1fr}.nav-link{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+  <nav>
+    <img src="logo.png" alt="" width="28" height="28" style="border-radius:8px;display:block"><span class="brand">Clarion</span>
+    <span class="spacer"></span>
+    <a class="nav-link" href="#features">Возможности</a>
+    <a class="btn" href="https://clarionai.serveousercontent.com/updates/Clarion_0.1.6_x64-setup.exe">Скачать</a>
+  </nav>
+
+  <section class="hero">
+    <span class="badge"><i></i>Clarion AI уже подключён</span>
+    <h1>AI-агент, который работает на твоём компьютере</h1>
+    <p class="lead">Clarion читает и правит файлы, запускает команды и управляет окнами.
+      Без ключей и регистрации: скачал, установил, пользуешься.</p>
+    <a class="btn big" href="https://clarionai.serveousercontent.com/updates/Clarion_0.1.6_x64-setup.exe">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>
+      Скачать для Windows
+    </a>
+    <div class="meta">v0.1.6 · 4 МБ · Windows 10/11 · бесплатно</div>
+  </section>
+
+  <div class="window" aria-hidden="true">
+    <div class="titlebar"><img src="logo.png" alt="" width="20" height="20" style="border-radius:6px;display:block"> Clarion
+      <span class="dots"><span>—</span><span>□</span><span>✕</span></span></div>
+    <div class="app">
+      <aside class="side">
+        <div class="new">Новый диалог</div>
+        <a class="on" href="#">Собрать проект и проверить ошибки</a>
+        <a href="#">Разобрать логи сервера</a>
+        <a href="#">Сайт для скачивания</a>
+        <a href="#">Скрипт резервных копий</a>
+        <div class="foot">Настройки</div>
+      </aside>
+      <div class="chat">
+        <div class="msg-user">Собери проект и почини ошибки, если будут</div>
+        <div class="msg-ai">Собрал. Была одна ошибка типов в настройках провайдера — исправил, сборка чистая.
+          <div class="work">
+            <span><i></i>Работал 42 с · 6 действий</span>
+            <span><i></i>Изменён 1 файл</span>
+          </div>
+        </div>
+        <div class="composer">Сообщение агенту
+          <div class="row">
+            <span class="chip">Без ограничений</span>
+            <span class="chip">Clarion AI · clarion-fast</span>
+            <span class="send">↑</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="features" id="features">
+    <div class="card"><h2>Clarion AI внутри</h2>
+      <p>Модели подключены на сервере и обновляются сами. Ключи и регистрация не нужны.</p></div>
+    <div class="card"><h2>Контроль действий</h2>
+      <p>Подтверждения перед изменениями, режимы доступа и журнал того, что агент сделал.</p></div>
+    <div class="card"><h2>Свои модели</h2>
+      <p>Ollama на своём ПК или любой OpenAI-совместимый API — добавляются в настройках.</p></div>
+  </section>
+
+  <section class="cta">
+    <h2>Скачай Clarion и попробуй</h2>
+    <a class="btn big" href="https://clarionai.serveousercontent.com/updates/Clarion_0.1.6_x64-setup.exe">Скачать для Windows</a>
+    <div class="meta">Если Windows покажет SmartScreen — «Подробнее» → «Выполнить в любом случае»</div>
+  </section>
+
+  <footer>
+    <img src="logo.png" alt="" width="22" height="22" style="border-radius:6px;display:block">
+    <span>Clarion</span>
+    <span class="spacer"></span>
+    <a href="https://clarionai.serveousercontent.com">Статус Clarion AI</a>
+  </footer>
+</div>
+</body>
+</html>
