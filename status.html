@@ -79,7 +79,11 @@
   function clarionClassify(health, pub) {
     var healthOk = !!health && (health.ok === true ||
       ["ok", "healthy", "up"].indexOf(String(health.status || "").toLowerCase()) >= 0);
-    var maintenance = !!((pub && pub.maintenance) || (health && health.maintenance) ||
+    var rawAnn = pub && pub.announcement;
+    var annText = (typeof rawAnn === "string" ? rawAnn
+      : (rawAnn && typeof rawAnn.text === "string" ? rawAnn.text : "")).trim();
+    var annMaintenance = !!(rawAnn && typeof rawAnn === "object" && rawAnn.maintenance);
+    var maintenance = !!((pub && pub.maintenance) || annMaintenance || (health && health.maintenance) ||
       (pub && String(pub.status || "").toLowerCase() === "maintenance"));
     var quota = (pub && pub.quota_warning) || null;
     var state, label;
@@ -96,7 +100,7 @@
       appVersion: (pub && pub.app && pub.app.latest_version) || null,
       downloadUrl: (pub && pub.app && (pub.app.mirror_url || pub.app.download_url)) || null,
       mirrorUrl: (pub && pub.app && pub.app.download_url) || null,
-      announcement: (pub && pub.announcement) || quota || null
+      announcement: annText || (quota ? "Расход приближается к лимиту квоты." : null)
     };
   }
   if (typeof module !== "undefined" && module.exports) {
