@@ -1,11 +1,11 @@
 {
-  "version": "0.1.40",
-  "notes": "Меню аккаунта теперь вертикальное: узкая высокая панель, полосы лимитов горизонтальные.",
-  "pub_date": "2026-12-26T22:39:29Z",
+  "version": "0.1.41",
+  "notes": "Меню аккаунта приведено к стилю приложения: компактная панель, шапка как строка сайдбара, лимиты без карточек.",
+  "pub_date": "2026-12-26T23:07:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekFRdHdwWS8wYlkvTzdMYmVXMEVKTWwwM3JsUUZtWWI5ZVQ5QXpNaFlpOUU0aVl5UUZRU2JWSGhYZVFOWkw4c0VsblVkeHZ4dUpqRXV3WkpZZU5aOFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI0NzEyCWZpbGU6Q2xhcmlvbl8wLjEuNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40MApFOGFNRStlbTFZWDlJYUk5Nk02cEh3RGFRK2JNL0ZJRGYxb0J4QjY1eWtVU1JjcXhOSVpleDNJZnpqQ3l5eVYwZHdVUVJIR0FHVlQwMDE4U0wwU0FEZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek5VRXhma0JWRVlKd0JNQ2EyYnRYWEljMXR3cmZqTWc2ZHdRWmlLUTRZampjSEdLVDJCMnZ0T1FtSHV0djhYZ0w3S1l6eUVvaW5qSG1iKzErSERqM3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI2NDA5CWZpbGU6Q2xhcmlvbl8wLjEuNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40MQpTd3dqVUY2Rmg5M0w3TWpMdnNHRkRKNHl3VTlKRng4L3c2N08zZ0o1U0I4R1l5MSsyaGdVeEszQng5ZVhUOW1KUHhzdGhoOXc5MkNNNTVQeW5lOWREZz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.41_x64-setup.exe"
     }
   }
 }
