@@ -1,11 +1,11 @@
 {
-  "version": "0.1.22",
-  "notes": "Контекст модели теперь определяется надёжно: лимит хранится для каждой модели отдельно, контексты Clarion AI подтягиваются с сервера, а неудачное определение повторяется само. Процент заполнения контекста в кружке расхода больше не пропадает.",
-  "pub_date": "2026-12-26T08:31:21Z",
+  "version": "0.1.23",
+  "notes": "Изменения моделей Clarion AI в админке теперь применяются сами, без перезапуска: список моделей и модель по умолчанию перечитываются с сервера, отключённая модель в чате заменяется на актуальную. Обновление больше не падает молча: при сбое основного сервера Clarion сам пробует зеркало, а если не вышло — показывает причину.",
+  "pub_date": "2026-12-26T09:40:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekJ0RFBoSjdQQUZnemNhV2tIV0FRUVNxVzVMWGNqYWswdnJkUUg0WldvMzgyQ21HcDJQbDFvazN4RmdIK0RjOWp1UnFwL2E1UVMyNFhGOHprRFpmOWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjczODgwCWZpbGU6Q2xhcmlvbl8wLjEuMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMgpYSU82QVdKRlBxVFpVajVTVW5ZMEsyTkN0MjNHMGZLVDd2K0pKVVpGdDdseENZNmpuUWQrdFdJUHoxSnFTN1lieFI4YXV5N0hndFptQTNneGZwTCtDQT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.22_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZJRG03eEdZUTViTDNWeUN0aDZGU1R1ZE50V3ljMCtWRWNUSGo2VUNuYjZFY3ZpUFJHNkxPdVk5Y1J0SWM4ZFJMUmNFZkQyVDYxamhXWW1rMkNwWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc4MDM3CWZpbGU6Q2xhcmlvbl8wLjEuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMwpQdndrU0VRQWtac1Z3TzFQbDNFTldvNllNWWNONjJYejJKQUhvTWxhOHNiNHMzOUJkdkFnMHpSb1gzakJZME1mMmtKRkhEZFAzOEhyVzRnNXNXV3JDZz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.23_x64-setup.exe"
     }
   }
 }
