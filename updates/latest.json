@@ -1,11 +1,11 @@
 {
-  "version": "0.1.35",
-  "notes": "Окно входа и кабинета больше не вспыхивает огромным на пол-экрана: сразу открывается нужного размера по центру.",
-  "pub_date": "2026-12-26T21:53:34Z",
+  "version": "0.1.24",
+  "notes": "В настройках провайдеров убран блок Clarion AI под списком: заголовок, описание встроенного провайдера и поле ручного резервного адреса сервера больше не показываются. Ручной резервный адрес также больше не используется; автоматический переход на адреса, которые присылает сам сервер, работает как раньше.",
+  "pub_date": "2026-12-26T11:31:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekFBVmNDZ0g1YldTdmtWa1NkNitoYmtzQWVDbEJYNExzOS84L1ZDYUN5YUpmZ0dVSmJPbnBqVzRqWFJkYk1zK1pFZ0N4dnUza1VkMzEwQzZsWERFblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIxOTczCWZpbGU6Q2xhcmlvbl8wLjEuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNQpJTWF0SXd2eWVJR3JjSTY5RDB4UWpxTkdnNENwOXhlU1ZEcklmUGEzSnlqY0hRQnFlOXN1RC96RUdOeEgzbDMrYWZmd3k2Z2VGNFQxUFFVc0VLajZBdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekVtUFVmT2svUlhUMmVDYXV0TU85YWdJVml0SlYrbWRTaXZ1VkVJUFlWNkJCNS9Tb1B1M1M2MEpzTEFadjhrcVd3UGJtOGVCWkw3bEFYOWp4UTEzc0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0NzEzCWZpbGU6Q2xhcmlvbl8wLjEuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yNApqeVlLeTBFc2Y5S2hLRkFHMVRlRXlrVnlrck52Yjh1QXJRR1dWUmw5YStHTlJCakFSclRiWVJtN1R0VC9GRmllNVFZZ0VUMGk4OGYyODluWlBRMThEQT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.24_x64-setup.exe"
     }
   }
 }
