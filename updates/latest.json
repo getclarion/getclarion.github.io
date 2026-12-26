@@ -1,11 +1,11 @@
 {
-  "version": "0.1.28",
-  "notes": "Кнопка подтверждения в диалогах согласия больше не белая: спокойный зелёный акцент в стиле остальных кнопок приложения.",
-  "pub_date": "2026-12-26T19:44:21Z",
+  "version": "0.1.29",
+  "notes": "Вторая кнопка в диалогах согласия больше не чёрно-серая плашка: светлая поверхность с тонкой рамкой в стиле приложения.",
+  "pub_date": "2026-12-26T19:48:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekdSRGkza0huWmcwcHFIa1pRU0x0N1c4REF4dnhHKzVmc3ZlcXdLQVR3U2hJZ0ZCTlYvL0Y5TjNsQmRSaTB6ZmhMckxnbTZPNmRDSkYwTlJlbUlTZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE0MTg3CWZpbGU6Q2xhcmlvbl8wLjEuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yOApad2hKNjVxTnVCNWIyN0FDSzlOcTdBNURGeDNXYm5yL1k3SUpTTGVicE1oWFlrT1dPc2VrSllHdDR0V3IybDI1QkU0NG1UTk53TTVoVllIMU43RmZDdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekdUcHRSUTdtUGlMWFZrMmZxQTFFcEQ3VmNvZCtnbFJTajhJa2lqOVBlSXVvdnJTY3V0QW5lZXpQYklYZHNlamFTTkVEL0dNMWtrM3FLOGVZbkFVaUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE0NDAxCWZpbGU6Q2xhcmlvbl8wLjEuMjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yOQo1c3J6WUNTZHZKMW1xc1I1THhLUU54MXRUNW84RUZSOHdNY09PejNKeXExUDdoSlI2ZjJGU1E3QWJiaHlFa3dZSHBwY2t1ejNFY0NhNEVGTXRzTzdCUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.29_x64-setup.exe"
     }
   }
 }
