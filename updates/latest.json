@@ -1,11 +1,11 @@
 {
-  "version": "0.1.23",
-  "notes": "Изменения моделей Clarion AI в админке теперь применяются сами, без перезапуска: список моделей и модель по умолчанию перечитываются с сервера, отключённая модель в чате заменяется на актуальную. Обновление больше не падает молча: при сбое основного сервера Clarion сам пробует зеркало, а если не вышло — показывает причину.",
-  "pub_date": "2026-12-26T09:40:38Z",
+  "version": "0.1.25",
+  "notes": "Долгая работа больше не умирает молча: если модель сожгла лимит длины ответа на размышления и вернула пустой результат, Clarion сам повторяет шаг с требованием сразу действовать; оборванный на полуслове ответ продолжается с места обрыва. Оборванный стрим без конца ответа теперь честная ошибка, а не пустое «готово».",
+  "pub_date": "2026-12-26T19:15:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZJRG03eEdZUTViTDNWeUN0aDZGU1R1ZE50V3ljMCtWRWNUSGo2VUNuYjZFY3ZpUFJHNkxPdVk5Y1J0SWM4ZFJMUmNFZkQyVDYxamhXWW1rMkNwWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc4MDM3CWZpbGU6Q2xhcmlvbl8wLjEuMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yMwpQdndrU0VRQWtac1Z3TzFQbDNFTldvNllNWWNONjJYejJKQUhvTWxhOHNiNHMzOUJkdkFnMHpSb1gzakJZME1mMmtKRkhEZFAzOEhyVzRnNXNXV3JDZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2eklDUTFtYjA0ODR0bnFwVGQ5eGR5M3d0cyt5TTZDTzlEeUVDYU05WDJzdlZkdlVTbnhmYjBwb0pILzBjdmJLRk9ncUZQdWZSZWN4V2l5Y1VKZDUyVHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEyNDY1CWZpbGU6Q2xhcmlvbl8wLjEuMjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yNQphR0ZxdnlabUlrR3RjaWZnTVArYWQ1NVkyNlZJRzd0VHVXTXRlS0Y5UEUwdmxTTXlaZTNwNVdNUmtUYUgrWndVMlZEaTViVC9NM3VXMnozeTBzZmVEUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.25_x64-setup.exe"
     }
   }
 }

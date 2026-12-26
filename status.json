@@ -1,15 +1,15 @@
 {
   "announcement": "",
   "app": {
-    "download_url": "https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.23_x64-setup.exe",
-    "latest_version": "0.1.23",
-    "mirror_url": "https://getclarion.github.io/updates/Clarion_0.1.23_x64-setup.exe"
+    "download_url": "https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.25_x64-setup.exe",
+    "latest_version": "0.1.25",
+    "mirror_url": "https://getclarion.github.io/updates/Clarion_0.1.25_x64-setup.exe"
   },
   "maintenance": false,
   "quota_warning": null,
   "server_urls": [
     "https://clarion.apps.bot-hosting.cloud"
   ],
-  "server_version": "2.2.2",
+  "server_version": "2.2.3",
   "status": "ok"
 }
