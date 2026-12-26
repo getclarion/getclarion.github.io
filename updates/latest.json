@@ -1,11 +1,11 @@
 {
-  "version": "0.1.32",
-  "notes": "Вход в аккаунт без мини-окна: клик по строке пользователя внизу сайдбара сразу открывает большой браузер со страницей входа (GitHub / Google), у вошедшего клик открывает кабинет на сайте. Выход из аккаунта и полосы лимитов переехали в настройки.",
-  "pub_date": "2026-12-26T21:13:23Z",
+  "version": "0.1.33",
+  "notes": "Исправлен вход в аккаунт: кнопка «Войти» больше не показывает ошибку «Not allowed to open url», браузер со страницей входа открывается как задумано.",
+  "pub_date": "2026-12-26T21:19:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekd2WVNqTVJhdkNjblFUMlVRSEUvYlRxcGtlZStWdkJzSXhZUjhSa1NVbU9FZWkrd2lFa2dRblBHa0w0cFJjT1BCTVVLcVdueExRNXl6QWpvdmV4SEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5NTA3CWZpbGU6Q2xhcmlvbl8wLjEuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMgpka0RwQ29Gb1ZqMlRvRzRZSllHYW9iVk1xWnZ0MWZhOWRpZ2lTaEdLdmxqVTRHNzk5M2pLUXlKT0RodEJ0ajg1dVRsZUdBTU9qQTVRa1BWRkgxS1JDUT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekVHQ2p3TzhBS2NSUm9SQkxVZ3U1UTVESFNHZXRTZkxhbmhEejZZQlJpS2U5aU5nVm83bFdYbWZJb0ZCZ203YnpmeU1Icmk4bmt3bGJ3UlIrcXdDWlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5OTUxCWZpbGU6Q2xhcmlvbl8wLjEuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMwpKbnRacEt0ZzJzOUIzUzhDMkdjdURWbEdTWmJlbk9RMkl5S3hyaXh3MloyK2lzKzRBRE1GVS83dnB1bUhuMGhrV2s1bGpJL29IbHJaVDZnbjV0ZGNEQT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.33_x64-setup.exe"
     }
   }
 }
