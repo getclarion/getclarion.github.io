@@ -1,11 +1,11 @@
 {
-  "version": "0.1.31",
-  "notes": "Аккаунты Clarion AI: вход через GitHub или Google, аватарка и ник внизу сайдбара. Без регистрации гостевые лимиты 20 запросов и 50 тысяч токенов в день, с аккаунтом 200 запросов, 3,5 млн токенов в день и 50 млн в месяц.",
-  "pub_date": "2026-12-26T21:06:22Z",
+  "version": "0.1.32",
+  "notes": "Вход в аккаунт без мини-окна: клик по строке пользователя внизу сайдбара сразу открывает большой браузер со страницей входа (GitHub / Google), у вошедшего клик открывает кабинет на сайте. Выход из аккаунта и полосы лимитов переехали в настройки.",
+  "pub_date": "2026-12-26T21:13:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekNBdzFjVTZuMHNGYkV1ckxGdjRBekZWTGtxZm0yQUVGQ21ZNDk0NU9yTFc4cllhL2ZrczBxd3NIZ3l1cnY4NnZQdnU1TjRzczBvaXBiMXZxSndpWWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5MTU2CWZpbGU6Q2xhcmlvbl8wLjEuMzFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMQovd2ZsQzh4TzYwc1VsWVR4L3FERFE3MTR0UlBvODU5amF0cnhFZktBVHR1THczT05ENHM0Ym9kWlgxcktzV1ZsOHl4U3hYQmFxVkVUc1NiMElsbVFEdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekd2WVNqTVJhdkNjblFUMlVRSEUvYlRxcGtlZStWdkJzSXhZUjhSa1NVbU9FZWkrd2lFa2dRblBHa0w0cFJjT1BCTVVLcVdueExRNXl6QWpvdmV4SEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5NTA3CWZpbGU6Q2xhcmlvbl8wLjEuMzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMgpka0RwQ29Gb1ZqMlRvRzRZSllHYW9iVk1xWnZ0MWZhOWRpZ2lTaEdLdmxqVTRHNzk5M2pLUXlKT0RodEJ0ajg1dVRsZUdBTU9qQTVRa1BWRkgxS1JDUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.32_x64-setup.exe"
     }
   }
 }
