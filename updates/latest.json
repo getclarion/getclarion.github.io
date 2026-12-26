@@ -1,11 +1,11 @@
 {
-  "version": "0.1.24",
-  "notes": "В настройках провайдеров убран блок Clarion AI под списком: заголовок, описание встроенного провайдера и поле ручного резервного адреса сервера больше не показываются. Ручной резервный адрес также больше не используется; автоматический переход на адреса, которые присылает сам сервер, работает как раньше.",
-  "pub_date": "2026-12-26T11:31:54Z",
+  "version": "0.1.36",
+  "notes": "Аккаунт открывается окном внутри приложения вместо сайта в браузере.",
+  "pub_date": "2026-12-26T22:05:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekVtUFVmT2svUlhUMmVDYXV0TU85YWdJVml0SlYrbWRTaXZ1VkVJUFlWNkJCNS9Tb1B1M1M2MEpzTEFadjhrcVd3UGJtOGVCWkw3bEFYOWp4UTEzc0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0NzEzCWZpbGU6Q2xhcmlvbl8wLjEuMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yNApqeVlLeTBFc2Y5S2hLRkFHMVRlRXlrVnlrck52Yjh1QXJRR1dWUmw5YStHTlJCakFSclRiWVJtN1R0VC9GRmllNVFZZ0VUMGk4OGYyODluWlBRMThEQT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ektwU3JYc0F2OVJnOUNSMjZkcGZDdlIrVFRTVHZPSUI1dGtWbEQrZFd6bTlnTDhFbnhJSk9MOWVHcThXckVPd3VmVUk4NmNtc0lUaDJKRnIrRDZIK1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyNzYyCWZpbGU6Q2xhcmlvbl8wLjEuMzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNgpvaFJ0aVJycXpaNkVjNkE3aU1uQmozbFl0WkI3R3RjclhCYkJoYWRmanZodURCcHQ5Tk5xM0g5N2lsc2xFd3JUMENJWkgzRkNST3BLLzhMMDVvMnRBUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.36_x64-setup.exe"
     }
   }
 }
