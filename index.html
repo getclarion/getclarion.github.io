@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clarion: AI-агент для Windows</title>
-<meta name="description" content="Clarion работает в твоих папках на Windows: читает и правит файлы, запускает команды, проверяет результат. Встроенный Clarion AI работает и без регистрации, с аккаунтом GitHub или Google лимиты выше.">
+<meta name="description" content="Clarion работает в твоих папках на Windows: читает и правит файлы, запускает команды, проверяет результат. Встроенный Clarion AI, регистрация и свои ключи не нужны.">
 <link rel="canonical" href="https://getclarion.github.io/">
-<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="logo.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Clarion: AI-агент для Windows">
 <meta property="og:description" content="Пишешь задачу обычными словами. Clarion делает её на твоём компьютере и показывает каждый шаг.">
@@ -18,13 +18,12 @@
 
 <header>
   <nav class="nav">
-    <a class="brand" href="./"><img src="logo.svg" alt="" width="24" height="24">Clarion</a>
+    <a class="brand" href="./"><img src="logo.png" alt="" width="24" height="24">Clarion</a>
     <a class="link hide-sm" href="#how">Как работает</a>
     <a class="link hide-sm" href="#control">Контроль</a>
     <a class="link" href="changelog.html">Что нового</a>
     <a class="link" href="status.html">Статус</a>
     <span class="spacer"></span>
-    <a class="btn small login" href="https://clarion.apps.bot-hosting.cloud/login">Войти</a>
     <a class="btn small" href="#download">Скачать</a>
   </nav>
 </header>
@@ -32,16 +31,16 @@
 <main>
 
 <section class="hero">
-  <p class="kicker"><img src="logo.svg" alt="" width="28" height="28">Clarion для Windows</p>
+  <p class="kicker"><img src="logo.png" alt="" width="28" height="28">Clarion для Windows</p>
   <h1>AI-агент, который работает<br>в твоих папках</h1>
   <p class="lead">Пишешь задачу обычными словами. Clarion читает файлы, правит код,
     запускает команды в терминале и проверяет результат. <b>Перед важным действием
     он спрашивает разрешение</b>, а каждый шаг виден в журнале работы.</p>
   <div class="cta">
-    <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.35_x64-setup.exe">Скачать для Windows</a>
+    <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.24_x64-setup.exe">Скачать для Windows</a>
     <a class="btn big ghost" href="#how">Как это работает</a>
   </div>
-  <p class="meta">Версия 0.1.35 · установщик 4,9 МБ · Windows 10/11 (64-бит) · бесплатно</p>
+  <p class="meta">Версия 0.1.24 · установщик 4,9 МБ · Windows 10/11 (64-бит) · бесплатно</p>
   <figure>
     <img src="shots/hero.png" width="1920" height="1032"
       alt="Окно Clarion: список диалогов слева, новый диалог по центру">
@@ -135,14 +134,11 @@
   <div class="two">
     <div>
       <h3>Clarion AI уже внутри</h3>
-      <p>Свои API-ключи не нужны. Приложение работает и без регистрации: при первом запуске оно само
-        регистрирует устройство на сервере Clarion AI и получает доступ к моделям, но с урезанными
-        лимитами, <b>20 запросов и 50 тысяч токенов в день</b>.</p>
-      <p>Вход через GitHub или Google поднимает лимиты до <b>200 запросов и 3,5 миллиона токенов
-        в день, 50 миллионов в месяц</b>. Пароль придумывать не надо, вход прямо из приложения
-        или на <a href="https://clarion.apps.bot-hosting.cloud/login">странице входа</a>.
-        Список моделей обновляется с сервера, переустанавливать приложение ради новой модели не надо.
-        Текущее состояние сервера видно на <a href="status.html">странице статуса</a>.</p>
+      <p>Регистрация не нужна и свои API-ключи не нужны. При первом запуске приложение само
+        регистрирует устройство на сервере Clarion AI и получает доступ к моделям.
+        Список моделей обновляется с сервера, переустанавливать приложение ради новой модели не надо.</p>
+      <p>Доступ бесплатный, но <b>с лимитами</b>: сервер общий, поэтому скорость и объём
+        запросов ограничены. Текущее состояние сервера видно на <a href="status.html">странице статуса</a>.</p>
     </div>
     <div>
       <h3>Свои провайдеры тоже можно</h3>
@@ -158,15 +154,15 @@
   <h2>Скачать Clarion</h2>
   <div class="download">
     <div class="row">
-      <p class="file">Clarion_0.1.35_x64-setup.exe
-        <span>Версия 0.1.35 · 4,9 МБ · Windows 10/11, 64-бит</span></p>
+      <p class="file">Clarion_0.1.24_x64-setup.exe
+        <span>Версия 0.1.24 · 4,9 МБ · Windows 10/11, 64-бит</span></p>
       <span class="spacer"></span>
-      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.35_x64-setup.exe">Скачать</a>
+      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.24_x64-setup.exe">Скачать</a>
     </div>
-    <p class="hash">SHA-256: <span id="sha">e4377c1cdbcbccbcb6d3f92cb640f9118867b518f52b296d0bbb2df7c854f9d1</span><button type="button" id="copy-sha">Копировать</button></p>
+    <p class="hash">SHA-256: <span id="sha">4dbe4db3cf19a28559284a1c698c601f748ade5ce435c948dd14a0291ead097b</span><button type="button" id="copy-sha">Копировать</button></p>
   </div>
   <p class="note">Не скачивается с этой страницы? Есть
-    <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.35_x64-setup.exe">зеркало загрузки</a>,
+    <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.24_x64-setup.exe">зеркало загрузки</a>,
     файл там тот же, контрольная сумма совпадает.</p>
   <p class="note">Установщик пока без цифровой подписи, поэтому Windows SmartScreen может показать
     предупреждение о неизвестном издателе. Это ожидаемо для нового приложения. Если сомневаешься,
@@ -179,10 +175,9 @@
   <h2>Частые вопросы</h2>
   <details>
     <summary>Нужна ли регистрация или свой API-ключ?</summary>
-    <p>Свой API-ключ не нужен, а регистрация необязательна. Без неё встроенный Clarion AI работает
-      сразу после установки, но с урезанными лимитами: 20 запросов и 50 тысяч токенов в день.
-      Вход через GitHub или Google даёт 200 запросов и 3,5 миллиона токенов в день.
-      Свои ключи нужны только если хочешь подключить собственного провайдера.</p>
+    <p>Нет. Встроенный Clarion AI работает сразу после установки: приложение само регистрирует
+      устройство и получает доступ к моделям. Свои ключи нужны только если хочешь подключить
+      собственного провайдера.</p>
   </details>
   <details>
     <summary>Где хранятся мои диалоги и файлы?</summary>
@@ -201,8 +196,7 @@
     <summary>Это правда бесплатно? В чём подвох?</summary>
     <p>Приложение и встроенный Clarion AI бесплатные. Подвох в лимитах: модели работают на общем
       сервере, поэтому есть ограничения по числу и объёму запросов, а в часы нагрузки ответы могут
-      быть медленнее. Без регистрации лимиты ниже, вход через GitHub или Google их поднимает.
-      Если и этого мало, подключи своего провайдера со своим ключом.</p>
+      быть медленнее. Если лимитов мало, подключи своего провайдера со своим ключом.</p>
   </details>
   <details>
     <summary>Есть версии для macOS или Linux?</summary>
@@ -215,13 +209,12 @@
   </details>
 </section>
 
-  <p class="meta">SHA-256 установщика: <code>8f2ef14f728f9f61078e5c78e4fd2ec8e2ed75214adfa371b4759916d00f91f2</code></p>
 </main>
 
 <footer>
   <div class="foot">
     <span>© 2026 Clarion</span>
-    <span>Версия 0.1.35</span>
+    <span>Версия 0.1.24</span>
     <span class="spacer"></span>
     <a href="changelog.html">Что нового</a>
     <a href="status.html">Статус</a>

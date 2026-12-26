@@ -6,20 +6,19 @@
 <title>Что нового: Clarion</title>
 <meta name="description" content="История версий приложения Clarion: что изменилось в каждом обновлении.">
 <link rel="canonical" href="https://getclarion.github.io/changelog.html">
-<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="icon" type="image/png" href="logo.png">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
 <header>
   <nav class="nav">
-    <a class="brand" href="./"><img src="logo.svg" alt="" width="24" height="24">Clarion</a>
+    <a class="brand" href="./"><img src="logo.png" alt="" width="24" height="24">Clarion</a>
     <a class="link hide-sm" href="./#how">Как работает</a>
     <a class="link hide-sm" href="./#control">Контроль</a>
     <a class="link current" href="changelog.html">Что нового</a>
     <a class="link" href="status.html">Статус</a>
     <span class="spacer"></span>
-    <a class="btn small login" href="https://clarion.apps.bot-hosting.cloud/login">Войти</a>
     <a class="btn small" href="./#download">Скачать</a>
   </nav>
 </header>
@@ -31,91 +30,10 @@
     Здесь коротко, что менялось в последних выпусках.</p>
 
   <div class="release">
-    <div class="ver"><h2>0.1.35</h2><span class="date">27 декабря 2026</span></div>
-    <ul>
-      <li>Окно входа и кабинета больше не вспыхивает огромным на пол-экрана перед тем, как стать маленьким.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.34</h2><span class="date">27 декабря 2026</span></div>
-    <ul>
-      <li>Вход и кабинет открываются в небольшом окне браузера по центру экрана, а не во весь экран.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.33</h2><span class="date">27 декабря 2026</span></div>
-    <ul>
-      <li>Исправлен вход в аккаунт: кнопка «Войти» открывает браузер со страницей входа, без ошибки «Not allowed to open url».</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.32</h2><span class="date">27 декабря 2026</span></div>
-    <ul>
-      <li>Вход без мини-окна: клик по строке пользователя открывает большой браузер со страницей входа.</li>
-            <li>Выход из аккаунта и полосы лимитов переехали в настройки.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.31</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Аккаунты Clarion AI: вход через GitHub или Google, аватарка и ник внизу сайдбара.</li>
-            <li>Без регистрации гостевые лимиты, с аккаунтом 200 запросов и 3,5 млн токенов в день.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.30</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>У кнопок везде убраны рамки, линии и свечение по бокам.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.29</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Вторая кнопка в диалогах согласия: светлая поверхность с тонкой рамкой в стиле приложения.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.28</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Кнопка подтверждения в диалогах согласия больше не белая: спокойный зелёный акцент.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.27</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Диалоги согласия на Clarion AI и включения режима «Без ограничений» переделаны в общем стиле приложения.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.26</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Clarion AI включается только с явного согласия: диалог при первом запуске честно говорит, что запросы уходят на сервер и дальше модели. Без согласия облачного трафика нет.</li>
-      <li>Резервные адреса сервера принимаются только с доверенных хостов, режим «Без ограничений» — только после подтверждения с предупреждением.</li>
-      <li>SHA-256 установщика публикуется на сайте и рядом с файлом обновления.</li>
-    </ul>
-  </div>
-
-  <div class="release">
-    <div class="ver"><h2>0.1.25</h2><span class="date">26 декабря 2026</span></div>
-    <ul>
-      <li>Долгая работа больше не умирает молча: если модель сожгла лимит длины ответа на размышления и вернула пустой результат, Clarion сам повторяет шаг; оборванный ответ продолжается с места обрыва.</li>
-      <li>Оборванный стрим без конца ответа теперь честная ошибка, а не пустое «готово».</li>
-    </ul>
-  </div>
-
-  <div class="release">
     <div class="ver"><h2>0.1.24</h2><span class="date">26 декабря 2026</span></div>
     <ul>
-      <li>В настройках провайдеров убран блок Clarion AI под списком и поле ручного резервного адреса сервера.</li>
+      <li>В настройках провайдеров убран блок Clarion AI под списком: заголовок, описание встроенного провайдера и поле ручного резервного адреса сервера больше не показываются.</li>
+      <li>Ручной резервный адрес больше не используется; автоматический переход на адреса, которые присылает сам сервер, работает как раньше.</li>
     </ul>
   </div>
 
@@ -178,7 +96,7 @@
 <footer>
   <div class="foot">
     <span>© 2026 Clarion</span>
-    <span>Версия 0.1.35</span>
+    <span>Версия 0.1.24</span>
     <span class="spacer"></span>
     <a href="changelog.html">Что нового</a>
     <a href="status.html">Статус</a>
