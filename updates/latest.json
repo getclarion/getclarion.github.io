@@ -1,11 +1,11 @@
 {
-  "version": "0.1.33",
-  "notes": "Исправлен вход в аккаунт: кнопка «Войти» больше не показывает ошибку «Not allowed to open url», браузер со страницей входа открывается как задумано.",
-  "pub_date": "2026-12-26T21:19:50Z",
+  "version": "0.1.34",
+  "notes": "Вход и кабинет открываются в небольшом окне браузера по центру экрана, а не во весь экран: вход 520x760, кабинет 640x860.",
+  "pub_date": "2026-12-26T21:25:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekVHQ2p3TzhBS2NSUm9SQkxVZ3U1UTVESFNHZXRTZkxhbmhEejZZQlJpS2U5aU5nVm83bFdYbWZJb0ZCZ203YnpmeU1Icmk4bmt3bGJ3UlIrcXdDWlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE5OTUxCWZpbGU6Q2xhcmlvbl8wLjEuMzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zMwpKbnRacEt0ZzJzOUIzUzhDMkdjdURWbEdTWmJlbk9RMkl5S3hyaXh3MloyK2lzKzRBRE1GVS83dnB1bUhuMGhrV2s1bGpJL29IbHJaVDZnbjV0ZGNEQT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2eklMMjk4eW5jZmdOdnFHSXNwNzBsUFNuZldMVnBuWG1qdHpHdHl5MW5FR1l2dktLbG45aW9mRjVUUElvYjFxdW1uUGNrK1RIVGU4aEU4ZUtXMDhHa1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIwNTM5CWZpbGU6Q2xhcmlvbl8wLjEuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNAorZXZnVlpmYjFKUDA5RHlaRHhUbi9sOGRxMnZCZXFlOS8zUWVOcGZnN2haL3lJMmcvbzJZZi9Nbm5ORGhDZDRROGVaclBrck1odDFUTWlzUXBNS05Cdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.34_x64-setup.exe"
     }
   }
 }
