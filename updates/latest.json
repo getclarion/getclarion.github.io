@@ -1,11 +1,11 @@
 {
-  "version": "0.1.34",
-  "notes": "Вход и кабинет открываются в небольшом окне браузера по центру экрана, а не во весь экран: вход 520x760, кабинет 640x860.",
-  "pub_date": "2026-12-26T21:25:31Z",
+  "version": "0.1.35",
+  "notes": "Окно входа и кабинета больше не вспыхивает огромным на пол-экрана: сразу открывается нужного размера по центру.",
+  "pub_date": "2026-12-26T21:53:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2eklMMjk4eW5jZmdOdnFHSXNwNzBsUFNuZldMVnBuWG1qdHpHdHl5MW5FR1l2dktLbG45aW9mRjVUUElvYjFxdW1uUGNrK1RIVGU4aEU4ZUtXMDhHa1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIwNTM5CWZpbGU6Q2xhcmlvbl8wLjEuMzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNAorZXZnVlpmYjFKUDA5RHlaRHhUbi9sOGRxMnZCZXFlOS8zUWVOcGZnN2haL3lJMmcvbzJZZi9Nbm5ORGhDZDRROGVaclBrck1odDFUTWlzUXBNS05Cdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekFBVmNDZ0g1YldTdmtWa1NkNitoYmtzQWVDbEJYNExzOS84L1ZDYUN5YUpmZ0dVSmJPbnBqVzRqWFJkYk1zK1pFZ0N4dnUza1VkMzEwQzZsWERFblFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIxOTczCWZpbGU6Q2xhcmlvbl8wLjEuMzVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNQpJTWF0SXd2eWVJR3JjSTY5RDB4UWpxTkdnNENwOXhlU1ZEcklmUGEzSnlqY0hRQnFlOXN1RC96RUdOeEgzbDMrYWZmd3k2Z2VGNFQxUFFVc0VLajZBdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.35_x64-setup.exe"
     }
   }
 }
