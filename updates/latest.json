@@ -1,11 +1,11 @@
 {
-  "version": "0.1.27",
-  "notes": "Диалоги согласия на Clarion AI и включения режима «Без ограничений» переделаны в общем стиле приложения: иконка, короткий текст, две равные кнопки.",
-  "pub_date": "2026-12-26T19:39:53Z",
+  "version": "0.1.28",
+  "notes": "Кнопка подтверждения в диалогах согласия больше не белая: спокойный зелёный акцент в стиле остальных кнопок приложения.",
+  "pub_date": "2026-12-26T19:44:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekdVak1IM0NIK0lZcGFESTd4V3AyQVNCdlJNeUo2RjFnNXhiRnNQRi9CdHV6T3h5UEEzV2RtS0E2Um9aL2ZpSUV5WTZDTllDTFBQME9SVXo4UXNHS1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEzOTE1CWZpbGU6Q2xhcmlvbl8wLjEuMjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yNwpTY25aNHorYVBqczduVm52eFFMM25oZExBV2dMTlFHZEc0RW0raG9uWVJGT0luR1duWUVBb1hrQ21zNnAwRVZVZE0yb3grTForQ1dSVmxhd24vUm5DQT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekdSRGkza0huWmcwcHFIa1pRU0x0N1c4REF4dnhHKzVmc3ZlcXdLQVR3U2hJZ0ZCTlYvL0Y5TjNsQmRSaTB6ZmhMckxnbTZPNmRDSkYwTlJlbUlTZUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzE0MTg3CWZpbGU6Q2xhcmlvbl8wLjEuMjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yOApad2hKNjVxTnVCNWIyN0FDSzlOcTdBNURGeDNXYm5yL1k3SUpTTGVicE1oWFlrT1dPc2VrSllHdDR0V3IybDI1QkU0NG1UTk53TTVoVllIMU43RmZDdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.28_x64-setup.exe"
     }
   }
 }
