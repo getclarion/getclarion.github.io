@@ -1,11 +1,11 @@
 {
-  "version": "0.1.37",
-  "notes": "С аккаунтом Clarion AI теперь 1000 запросов в день вместо 200, а токены входа считаются втрое дешевле выходных.",
-  "pub_date": "2026-12-26T22:16:03Z",
+  "version": "0.1.38",
+  "notes": "Аватарка аккаунта снова видна: картинки профиля GitHub и Google больше не режутся политикой безопасности.",
+  "pub_date": "2026-12-26T22:22:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZxYUt2WXYwc0huMzRrNDJoN2dTOENabVkzK0dEakdRNnVVZm9MMHp0ZTg5TmZUV0xwZHhZTGRRNXVSVVBZWWtGSkd6akJ2SXRjREt1bi9uQU4zU1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIzMzE2CWZpbGU6Q2xhcmlvbl8wLjEuMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zNwo0MzE5TTRtOC9KZEdWWk4yTnpKWGxHcjRxMnZ3YmtOdXF1bTNJeXJyTWJkbUI0aThYWTZMSGJ0UEwwL0pkb2hZOXRhaWxOdUYzSHYrbkxzZkpWT21EZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekU4L2lmR1IrbGg5MlF3TkdWQXJLbER0cTFRT2pFdnpPWDJJdVIrc3BnWU5rQ3pqdTFVNUNSeGh5alAzSU5zTk1FQVhsUUNkdlVURnZIcS9hWEpvVmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIzNjg4CWZpbGU6Q2xhcmlvbl8wLjEuMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4zOApoSytzRXYyeWJIOVBtdUN2TFlXZGp3SEhleEJubFBHcU1DWUtMaDRudkt3K3VWQjZOdEhodkJMKzh1bWowZlZtMlJSeTY4Y2x4aFNlZXRSWTBGUDVDUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.38_x64-setup.exe"
     }
   }
 }
