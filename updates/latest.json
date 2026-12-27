@@ -1,11 +1,11 @@
 {
-  "version": "0.1.62",
-  "notes": "Моды агента Plan / Ask / Agent: переключатель слева в композере, Plan составляет план с кнопкой «Выполнить план», Ask отвечает без инструментов.",
-  "pub_date": "2026-12-27T16:05:42Z",
+  "version": "0.1.63",
+  "notes": "Надпись мода в композере приглушена до цвета соседних кнопок меню.",
+  "pub_date": "2026-12-27T16:31:43Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek5VcEpBcUFGZTl4Q2xpcU4xS2RaUUl4OWwxVHNMQ1hDaGdCb05NdElnalhxcjZydlVpRngxVmdraXNwVVhsaXdsck5oQVhSeWFDMk43RVVOUGVtemdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg3NDczCWZpbGU6Q2xhcmlvbl8wLjEuNjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42MgpvMGtvUlR3RzZHVzdRclB4OHY2ckppalZCZVNFMTBNVXFzUnVOeDBZMHVCdmVrWFRGVFl0UEMvNG96ZUgrdWJmNUlOTTY3Smlnbk1nYkJWMFh0Y3pEZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekgxaVdISDVGOWF6ZGI1ZXduMjFqS00wWlhheDFya2VraVY1R3BHN0FPRlNCc21CWlY4VHl1UkY5eFRDcVcvWWhCaFRkT1YxMVBmR0pNNEFKS2x4UEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5MDQ1CWZpbGU6Q2xhcmlvbl8wLjEuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42MwpSZzNtL21vdFpZbE4yM1lUQVMremZWbU9LbFFpc2dRUlZFYjJBNGJOVXUyRlJwZkxVeExUNlg4dkhKS2FJWnpic0UxS1IwdVE5OHBlZE5zRWpZbkhDdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.63_x64-setup.exe"
     }
   }
 }
