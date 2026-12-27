@@ -1,11 +1,11 @@
 {
-  "version": "0.1.46",
-  "notes": "Стрелочки всех выпадающих кнопок панели композера ведут себя одинаково: в покое вверх, при открытом меню поворачиваются вниз.",
-  "pub_date": "2026-12-27T08:54:04Z",
+  "version": "0.1.47",
+  "notes": "Ошибки провайдеров больше не убивают запуск: ремонтный повтор при 400 Gemini, ретраи с паузой и Retry-After при 429, обрезанные вызовы инструментов не исполняются.",
+  "pub_date": "2026-12-27T09:24:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2elB3UjZiZ3ZUU2p1VlllN1RaSWpZNGRVd0pwRk11bDU3OE44OG1BUUFWSzhkcVh6WlAzTGYzNXkydE9yWjYyL3Jrb3Q3bi8wMmk5YVZKaW5BVUxFTlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxNTk2CWZpbGU6Q2xhcmlvbl8wLjEuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40NgpnSy9TNXF2ZGN2Ylp2QWdsRUc3QWJXRmlVSFE3NnB3OW9IbllDcklYRzFWY0N3T2FwSjVBUGE0NzcwMGFRSk1ta2F2UVhKeld6bldpeGJ1T2wzdnpEdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekJ1VlpmbDJiWER4NGVMcUV2UFVDTjVTVFlnTElBeEU1M2dBWDJqVkhTS1FvT3gyOFJTdEZXQmZwbjNBeGJMSGIvdldiR2ZhWE56aHcwc1p0cnpMK1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYzNDE5CWZpbGU6Q2xhcmlvbl8wLjEuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40NwppZ2o2RmFBdVA4MWl5anAvTTdSd1U0WmpvbDkzVzVtRTE1elhHK0l1MGFIUnNjR3VTVktYRFJ0OEgrNmVzcjB3N1p0clZqcENyd3M0VEJ2aitxU0dDQT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.47_x64-setup.exe"
     }
   }
 }
