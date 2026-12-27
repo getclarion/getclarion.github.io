@@ -1,11 +1,11 @@
 {
-  "version": "0.1.45",
-  "notes": "Кнопка уровня мышления больше не светится белым: надпись тем же приглушённым цветом, что и остальные кнопки панели композера.",
-  "pub_date": "2026-12-27T08:44:43Z",
+  "version": "0.1.46",
+  "notes": "Стрелочки всех выпадающих кнопок панели композера ведут себя одинаково: в покое вверх, при открытом меню поворачиваются вниз.",
+  "pub_date": "2026-12-27T08:54:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek0vZnZ1WDZ3V3FkbERpZWR3aGJnY1hmb2VoWUJ5bW0vSGhGTzhZWTF3YU1SV0VFU1FDVHZLMWlqVjI5ZDAyamt3ZUNOOVB1S3BWNlpGOVhlTjhBYWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxMDAzCWZpbGU6Q2xhcmlvbl8wLjEuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40NQoxS2FBTW9ERHBKV21hdVo3cXpRVGx1NVhaZUNjSVhQU3BISzA3dTdSTU1uZXdHUWRGb3k1UDF0WjdFLzJFbzU5NVc4Mm5ldzhGUENPT3IwVW1IREJDZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.45_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2elB3UjZiZ3ZUU2p1VlllN1RaSWpZNGRVd0pwRk11bDU3OE44OG1BUUFWSzhkcVh6WlAzTGYzNXkydE9yWjYyL3Jrb3Q3bi8wMmk5YVZKaW5BVUxFTlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzYxNTk2CWZpbGU6Q2xhcmlvbl8wLjEuNDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40NgpnSy9TNXF2ZGN2Ylp2QWdsRUc3QWJXRmlVSFE3NnB3OW9IbllDcklYRzFWY0N3T2FwSjVBUGE0NzcwMGFRSk1ta2F2UVhKeld6bldpeGJ1T2wzdnpEdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.46_x64-setup.exe"
     }
   }
 }
