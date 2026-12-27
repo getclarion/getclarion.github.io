@@ -1,11 +1,11 @@
 {
-  "version": "0.1.50",
-  "notes": "Облачный workspace: агент работает с файлами и терминалом в песочнице на сервере Clarion, файлы живут 24 часа.",
-  "pub_date": "2026-12-27T10:20:35Z",
+  "version": "0.1.51",
+  "notes": "Убраны все всплывающие описания при наведении курсора по всему интерфейсу.",
+  "pub_date": "2026-12-27T10:27:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek44bDlvaG9oUkxZSTM0dXFKVnAvQVNyZWoxZWxIelFWOUt4S1p5eWt5dC9xU0pobUt5Snc3N0FVZnR0bU5xbmxvMUFLUlN2L0pZTkZLbWxuT3pyK1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY2Nzg3CWZpbGU6Q2xhcmlvbl8wLjEuNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41MApTSkFEZFUveFI2VklDYU5DaFNGSFQybmxhc2RaUkZvNk9URm5ia1lsNEx3MXdHNURPeTRkeDg1V3haM3ZackIwZXd0UStqU0VhY0VpK0FQTVM5NzdBUT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.50_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekVhU3YxemxjNk5XZXB1QUxzMjVFZ01xYlVWRjc5ZXV2YjFsZjE1QkprazJoUk9jSW1wK0s3WGZaazQvdXZwZWd0OWVuQ3c4WEZxaGF0eHFwcVRac1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY3MjEwCWZpbGU6Q2xhcmlvbl8wLjEuNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41MQpOa1U3b3NvMDVIUWsxVkY1ZCtLNGswVnBiY3J4dVB4SkNJeEZVRHgxUU5RS2RrUEJGdGNZWXNJdUUrVTJ5dU5neTlTRFBIdlAvZGNUWDV6OEZnQlJBUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.51_x64-setup.exe"
     }
   }
 }
