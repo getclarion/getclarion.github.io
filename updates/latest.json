@@ -1,11 +1,11 @@
 {
-  "version": "0.1.66",
-  "notes": "Иконки нижнего меню композера стали цветными по смыслу: мод, облако/папка, щит разрешений и кольцо токенов каждый своим цветом, отправка синяя. Текст остался приглушённым.",
-  "pub_date": "2026-12-27T17:24:45Z",
+  "version": "0.1.67",
+  "notes": "Иконка щита разрешений в нижнем меню приведена к размеру соседних иконок.",
+  "pub_date": "2026-12-27T17:32:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekk0Rit3M2prMlF0RmdxdjlSc0xMbm44Y1JuRll2azdtSXhuMkZzU2RxcXJ1eHhDYTl6TDkxOTlyNmNDNFdyUjdKWGhCcjg2aVBkNnV4cFMxa2xOQndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkyMjE2CWZpbGU6Q2xhcmlvbl8wLjEuNjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42Ngo1OVBXYjlmSCtsQk9uNWJya2JIM0ZZeGxmTFowR0lCTGZGQmszdmdVS1dEcmNwZzkyQU1pb1B3VVVCMkRyd0xpSnd2MzN2dUhXV1MzbTBtVzhlcDlEUT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekV4UWUzRUdpVmp4NURpTDVLRkpJbVpldTZhL2wrR0M4L2tyQVRoNTl0TjMwYjNCZUtDSlcybzlDbjJqeGlKT0FjTGFaL0hvYWRmV2ZicWhYU09jNlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkyNzE0CWZpbGU6Q2xhcmlvbl8wLjEuNjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42Nwp1T2h0bEtOOTVoNytNK3J2aE9RR0xVNENPQUNrcHNDVjY1UUNOcEdyTm4wYVg1ejQ3M1duNEVjcVR5WUtuZU10UmFzalV2aDRnd3ZUWWt3ek82Q0JEQT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.67_x64-setup.exe"
     }
   }
 }
