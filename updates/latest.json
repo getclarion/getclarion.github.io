@@ -1,11 +1,11 @@
 {
-  "version": "0.1.48",
-  "notes": "Модель больше не отвечает «я не могу запускать команды» вместо работы: обязательный вызов инструмента на первом шаге задачи и автоматический повтор, если модель ответила текстом вместо инструмента.",
-  "pub_date": "2026-12-27T10:04:03Z",
+  "version": "0.1.49",
+  "notes": "Системный промпт агента полностью на английском; модель отвечает по-прежнему на языке пользователя.",
+  "pub_date": "2026-12-27T10:11:54Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekRIWmdZd1JhTERtcGFXTXBQWWdhL0ZJSUpVMVc5ekswRHhkbVpWNks0Ukk3ck04UHRndXM1dFhzdFdSM0pmMGs2R2JyRW0yMnFLZUdjeFBBYXkrZ3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY1Nzc5CWZpbGU6Q2xhcmlvbl8wLjEuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40OApwTkJpNUkwZU1WTUErMEc5emZUSDl5TFYyN0VQK3RlVlovMGVvZlFHNmQ1cndURmxYYlZhTnVQR0lFN29jRWxZSFBObnhrbm9PL2RGamVWN1FtVHhCdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek9RaDdMamwvMzZNTVNWTzV3NXNGNDNoelZSbFN6SVU2SzAvYytPY0VGUGJqcFJRaVdWSWF3UDJZOXpxUlFySmZuY2RDNENpdE85bVg5WFJwdlUvclE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzY2MjQ5CWZpbGU6Q2xhcmlvbl8wLjEuNDlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS40OQo4NVNXN3hpMTVVNDhuaTR5TmhiWStnYzVJU2xadCtnVy9yUFcvZ1o4dThpVk4rQTRybzU4UFd0WmRZOGpZTU5iTFZjTTBFR3NEZUJydWtDZTMwcHlDdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.49_x64-setup.exe"
     }
   }
 }
