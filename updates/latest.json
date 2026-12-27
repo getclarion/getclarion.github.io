@@ -1,11 +1,11 @@
 {
-  "version": "0.1.63",
-  "notes": "Надпись мода в композере приглушена до цвета соседних кнопок меню.",
-  "pub_date": "2026-12-27T16:31:43Z",
+  "version": "0.1.64",
+  "notes": "Кнопка «Подтвердить план» только переключает чат в Agent и ничего не отправляет. Смена мода в композере плавная.",
+  "pub_date": "2026-12-27T16:37:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekgxaVdISDVGOWF6ZGI1ZXduMjFqS00wWlhheDFya2VraVY1R3BHN0FPRlNCc21CWlY4VHl1UkY5eFRDcVcvWWhCaFRkT1YxMVBmR0pNNEFKS2x4UEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5MDQ1CWZpbGU6Q2xhcmlvbl8wLjEuNjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42MwpSZzNtL21vdFpZbE4yM1lUQVMremZWbU9LbFFpc2dRUlZFYjJBNGJOVXUyRlJwZkxVeExUNlg4dkhKS2FJWnpic0UxS1IwdVE5OHBlZE5zRWpZbkhDdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek1leFBUMS9nQW9IWVdQNU1YbGhVM1hxRXJjU3J0SG1TcVVIOStESi94YlZ0bU0wbWl2akNYWU90WTdoZlZNSFVaVkQ5MTJmdEd1YVJKRjZoWVpxYmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg5Mzc5CWZpbGU6Q2xhcmlvbl8wLjEuNjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42NAp2V2FUNngwbEtQdnpFLy8xM3VjSG1DQmRqeGk0bEZWRWVncGhSblBhNkwvNStkREdONlR5OGRiZTc5UlJFMTk3eVdYZmJRRWZibmh3THYwUVpIMWpBdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.64_x64-setup.exe"
     }
   }
 }
