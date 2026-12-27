@@ -1,11 +1,11 @@
 {
-  "version": "0.1.57",
-  "notes": "Защита от потери настроек и провайдеров, запуск программ в Auto спрашивает подтверждения, облако требует согласие, кнопка «Стоп» честная, лимиты берутся с сервера.",
-  "pub_date": "2026-12-27T13:00:01Z",
+  "version": "0.1.58",
+  "notes": "Меню аккаунта в строгом минимализме: дневная квота и месячный запас процентами со временем сброса, бейдж «Free · Без подписки», спокойный янтарный вместо красного при исчерпании квоты.",
+  "pub_date": "2026-12-27T14:33:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekowdEZJTlNHNnBXQ1M4cGVxdzMvRXRUQXVXdFNkOHFhNnljV09TcXBEMWZZUGNSZ3NXSGNteUZ5eU5PZlRWMlhGOFlNb2dCVklQWlNzL2tjelNQWEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc2MzMxCWZpbGU6Q2xhcmlvbl8wLjEuNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41NwphUjVZTjV3OFVESWEyc29XR01pcU9TRlUyNXJEbVd5TjY3UnFNQUVRKzhEUWVlakluRVVMRUt1T1F2dnRtVDhHV2RjNUJpZCticEdqYnJLcjRpWDNCZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ek1UM2xFYXRmcmFudWN2bUxERXk5MnNybUdJWk9WelYyWUszOTA1aXZNV3YybkZGTnQ2UkFjcE1sOG1LR21icnhtUU5KNFc4c3RsMUtKd3l3aGJURVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgxOTI2CWZpbGU6Q2xhcmlvbl8wLjEuNThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS41OAphRGRtczZKb2hMb0FrVGEwWlpnZ1IxYVdOR0o3N1BKaHY3RzBUdXNXZEY5T2w3bWdHQnErcWVmblQxNHQyMVNHUEdSQjNDUWNoMXFCanA3b0psYXBEQT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.58_x64-setup.exe"
     }
   }
 }
