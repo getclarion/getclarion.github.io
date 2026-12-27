@@ -1,10 +1,10 @@
 {
   "announcement": "",
   "app": {
-    "download_url": "https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.58_x64-setup.exe",
-    "latest_version": "0.1.58",
-    "mirror_url": "https://getclarion.github.io/updates/Clarion_0.1.58_x64-setup.exe",
-    "sha256": "88ddc40a47106ea4c40c66e57da038ac8c1d7a1705d5c45604766981c200aa72"
+    "download_url": "https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.59_x64-setup.exe",
+    "latest_version": "0.1.59",
+    "mirror_url": "https://getclarion.github.io/updates/Clarion_0.1.59_x64-setup.exe",
+    "sha256": "934b0e583b6d693088c9b5f6a3bf3e2500ce302626eb6d645393ef0b3794b780"
   },
   "maintenance": false,
   "quota_warning": null,
