@@ -1,11 +1,11 @@
 {
-  "version": "0.1.68",
-  "notes": "Выбор размышления отдельной кнопкой рядом с моделью. Кнопки отправки и остановки переделаны, палитра нижнего меню — тёплый графит, слоновая кость, латунь и шалфей.",
-  "pub_date": "2026-12-27T17:53:02Z",
+  "version": "0.1.69",
+  "notes": "Нижняя панель переработана в спокойный монохромный тулбар внутри композера. Исправлены лаги стриминга и долгое молчаливое ожидание первого токена.",
+  "pub_date": "2026-12-28T09:51:57Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekk4L3ZoYnFiR1VYZ0tnUW0yeFFidWJENHdDUFBubXlSeGVXMzk3bEN0a1hiSTRBTW9jUnI1R21iWWppelJVTmpnQnpnclphWnpmNkpRVFA2UXBkQndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkzODgzCWZpbGU6Q2xhcmlvbl8wLjEuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42OApBWFVpTGNtbTdIdm9nRVkyMXFMS29yanR6cTNpMUNyd2lwdzJEUTJYOGx1WW5rSDhQZEZhOXl6OGpPRExuaG53MGpSUEs2d2FOeTF1ZGlzUmZVNW9DZz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.68_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZVNjBuVkgwQ3g0aFFPZnhPN3lKQ0MyOFk5aU96VlRLbVhGbkdEMjF6Njh2VGR4QWhPTk9WZmhZS3dEZFIrNEtxZWUrZnYrWTNPb3ZiY1hwdEFlWGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNDUyCWZpbGU6Q2xhcmlvbl8wLjEuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42OQpWT1IvSzc5djZYMVJVbThHTGZMNUlXdEp0L1g3TTdaYmVtam1iamFSZ2Zqc3NTWEtQcGk4cWUxOXl6T3hqWTRGTDA5YUFMMjVrc2RvZGFQbHkrNUhEdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.69_x64-setup.exe"
     }
   }
 }
