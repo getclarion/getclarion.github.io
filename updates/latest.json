@@ -1,11 +1,11 @@
 {
-  "version": "0.1.69",
-  "notes": "Нижняя панель переработана в спокойный монохромный тулбар внутри композера. Исправлены лаги стриминга и долгое молчаливое ожидание первого токена.",
-  "pub_date": "2026-12-28T09:51:57Z",
+  "version": "0.1.70",
+  "notes": "Скорость: финальный ответ стримится кусками, интерфейс и скролл не лагают, диалоги хранятся в файлах. Шрифт мягче и не режет глаза. Трей: крестик при активной задаче прячет окно, агент дорабатывает в фоне.",
+  "pub_date": "2026-12-28T13:58:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZVNjBuVkgwQ3g0aFFPZnhPN3lKQ0MyOFk5aU96VlRLbVhGbkdEMjF6Njh2VGR4QWhPTk9WZmhZS3dEZFIrNEtxZWUrZnYrWTNPb3ZiY1hwdEFlWGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDUxNDUyCWZpbGU6Q2xhcmlvbl8wLjEuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42OQpWT1IvSzc5djZYMVJVbThHTGZMNUlXdEp0L1g3TTdaYmVtam1iamFSZ2Zqc3NTWEtQcGk4cWUxOXl6T3hqWTRGTDA5YUFMMjVrc2RvZGFQbHkrNUhEdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekZoYmhLM1VJenRlZFZHYXZ5czI1QnFodmpZOUlOTTUwMGVnamtFbXpQYjI3aXNOWlV0Q0EzQnk4L3E4aGgzOW1QVUJqckwxVU44bVJ6bC94V0IyWndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY2MjUxCWZpbGU6Q2xhcmlvbl8wLjEuNzBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43MApLSm1veUV3bThOeUs3Y1FFVVFpUy9WbkRMYUdXNWN3c05pc1hjSjdwVmliS1lnMk5sWHhpNFVzRUVuRjlhby9HdFNvZUh5UVpRUjBLMURjNEpMRWdCUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.70_x64-setup.exe"
     }
   }
 }
