@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clarion: AI-агент для Windows</title>
-<meta name="description" content="Clarion работает в твоих папках на Windows: читает и правит файлы, запускает команды, проверяет результат. Встроенный Clarion AI работает и без регистрации, с аккаунтом GitHub или Google лимиты выше.">
+<title>Clarion: AI-агент для Windows и Linux</title>
+<meta name="description" content="Clarion работает в твоих папках на Windows и Linux: читает и правит файлы, запускает команды, проверяет результат. Встроенный Clarion AI работает и без регистрации, с аккаунтом GitHub или Google лимиты выше.">
 <link rel="canonical" href="https://getclarion.github.io/">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Clarion: AI-агент для Windows">
+<meta property="og:title" content="Clarion: AI-агент для Windows и Linux">
 <meta property="og:description" content="Пишешь задачу обычными словами. Clarion делает её на твоём компьютере и показывает каждый шаг.">
 <meta property="og:url" content="https://getclarion.github.io/">
 <meta property="og:image" content="https://getclarion.github.io/shots/hero.png">
@@ -34,16 +34,16 @@
 
 <section class="hero">
   <div class="wrap center">
-    <p class="kicker reveal"><img src="logo.svg" alt="" width="30" height="30">Clarion для Windows</p>
+    <p class="kicker reveal"><img src="logo.svg" alt="" width="30" height="30">Clarion для Windows и Linux</p>
     <h1 class="reveal" style="--d:.08s">AI-агент, который работает<br>в твоих папках</h1>
     <p class="lead reveal" style="--d:.16s">Пишешь задачу обычными словами. Clarion читает файлы, правит код,
       запускает команды в терминале и проверяет результат. <b>Перед важным действием
       он спрашивает разрешение</b>, а каждый шаг виден в журнале работы.</p>
     <div class="cta reveal" style="--d:.24s">
-      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.70_x64-setup.exe">Скачать для Windows</a>
-      <a class="btn big ghost" href="#how">Как это работает</a>
+      <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.71_x64-setup.exe">Скачать для Windows</a>
+      <a class="btn big ghost" href="https://getclarion.github.io/updates/Clarion_0.1.71_amd64.AppImage">Скачать для Linux</a>
     </div>
-    <p class="meta reveal" style="--d:.32s">Версия 0.1.70 · установщик 4,7 МБ · Windows 10/11 (64-бит) · бесплатно</p>
+    <p class="meta reveal" style="--d:.32s">Версия 0.1.71 · Windows 10/11 (64-бит) · Linux x64, бета · бесплатно</p>
     <figure class="shot reveal" style="--d:.4s">
       <img id="hero-shot" src="shots/hero.png" width="1920" height="1032"
         alt="Окно Clarion: список диалогов слева, новый диалог по центру">
@@ -57,7 +57,7 @@
     <div class="stats">
       <div class="stat reveal">
         <p class="stat-num">4,7 МБ</p>
-        <p class="stat-label">размер установщика</p>
+        <p class="stat-label">установщик Windows</p>
       </div>
       <div class="stat reveal" style="--d:.1s">
         <p class="stat-num">2500</p>
@@ -191,7 +191,7 @@
         <h3>Свои провайдеры тоже можно</h3>
         <p>Если у тебя есть свой ключ или локальная модель, подключи их в настройках:
           поддерживаются <b>Ollama</b> и любой <b>OpenAI-совместимый API</b>.</p>
-        <p>Ключи своих провайдеров хранятся в диспетчере учётных данных Windows,
+        <p>Ключи своих провайдеров хранятся в системном хранилище учётных данных,
           а не в файле настроек. Запросы к своему провайдеру идут напрямую, минуя сервер Clarion AI.</p>
       </div>
     </div>
@@ -201,23 +201,32 @@
 <section id="download">
   <div class="wrap center">
     <p class="eyebrow reveal">Скачать</p>
-    <h2 class="reveal" style="--d:.08s">Clarion для Windows</h2>
+    <h2 class="reveal" style="--d:.08s">Clarion для Windows и Linux</h2>
     <div class="download reveal" style="--d:.16s">
       <div class="row">
-        <p class="file">Clarion_0.1.70_x64-setup.exe
-          <span>Версия 0.1.70 · 4,7 МБ · Windows 10/11, 64-бит</span></p>
+        <p class="file">Clarion_0.1.71_x64-setup.exe
+          <span>Версия 0.1.71 · 4,7 МБ · Windows 10/11, 64-бит</span></p>
         <span class="spacer"></span>
-        <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.70_x64-setup.exe">Скачать</a>
+        <a class="btn big" href="https://getclarion.github.io/updates/Clarion_0.1.71_x64-setup.exe">Скачать</a>
       </div>
-      <p class="hash">SHA-256: <span id="sha">a8f44fb4e8384df0e1598d017e4ca0e86db768d02a0f37a8da7ecb400e720895</span><button type="button" id="copy-sha">Копировать</button></p>
+      <p class="hash">SHA-256 Windows: <span id="sha">a5d914d281d8f15cac9d87e22e6a813522104c1527a911a20c040fb945636357</span><button type="button" class="copy-sha" data-target="sha">Копировать</button></p>
+      <div class="row download-linux">
+        <p class="file">Clarion_0.1.71_amd64.AppImage
+          <span>Версия 0.1.71 · 82,2 МБ · Linux x64, AppImage, бета</span></p>
+        <span class="spacer"></span>
+        <a class="btn big ghost" href="https://getclarion.github.io/updates/Clarion_0.1.71_amd64.AppImage">Скачать</a>
+      </div>
+      <p class="hash">SHA-256 Linux: <span id="sha-linux">e9f78bbd93053056691ac196a0d37ddb5c12b2d4d2e3bc12410bcc0b1e78007b</span><button type="button" class="copy-sha" data-target="sha-linux">Копировать</button></p>
     </div>
     <p class="note reveal">Не скачивается с этой страницы? Есть
-      <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.70_x64-setup.exe">зеркало загрузки</a>,
+      <a href="https://clarion.apps.bot-hosting.cloud/updates/Clarion_0.1.71_x64-setup.exe">зеркало загрузки</a>,
       файл там тот же, контрольная сумма совпадает.</p>
     <p class="note reveal">Установщик пока без цифровой подписи, поэтому Windows SmartScreen может показать
       предупреждение о неизвестном издателе. Это ожидаемо для нового приложения. Если сомневаешься,
       сверь SHA-256 скачанного файла с суммой выше.</p>
-    <p class="note reveal">Обновления приложение проверяет само при запуске и предлагает установить новую версию.
+    <p class="note reveal">Linux: скачанный AppImage сделай исполняемым (<code>chmod +x</code>) и запускай как обычную программу.
+      Автообновления в Linux-бете пока нет, новая версия скачивается вручную с этой страницы.</p>
+    <p class="note reveal">На Windows обновления приложение проверяет само при запуске и предлагает установить новую версию.
       Что изменилось в последних версиях, написано на странице <a href="changelog.html">«Что нового»</a>.</p>
   </div>
 </section>
@@ -257,7 +266,7 @@
     </details>
     <details>
       <summary>Есть версии для macOS или Linux?</summary>
-      <div class="faq-body"><p>Пока нет, только Windows 10 и 11, 64-бит.</p></div>
+      <div class="faq-body"><p>Linux есть: бета в виде AppImage для x64, скачивание выше. Версии для macOS пока нет.</p></div>
     </details>
     <details>
       <summary>Нашёл ошибку или есть идея. Куда писать?</summary>
@@ -265,7 +274,7 @@
         Опиши, что делал, что ожидал и что получилось. Скриншот окна обычно помогает быстрее всего.</p></div>
     </details>
     </div>
-    <p class="meta reveal">SHA-256 установщика: <code>a8f44fb4e8384df0e1598d017e4ca0e86db768d02a0f37a8da7ecb400e720895</code></p>
+    <p class="meta reveal">SHA-256 установщика Windows: <code>a5d914d281d8f15cac9d87e22e6a813522104c1527a911a20c040fb945636357</code></p>
   </div>
 </section>
 
@@ -274,7 +283,7 @@
 <footer>
   <div class="foot">
     <span>© 2026 Clarion</span>
-    <span>Версия 0.1.70</span>
+    <span>Версия 0.1.71</span>
     <span class="spacer"></span>
     <a href="changelog.html">Что нового</a>
     <a href="status.html">Статус</a>
@@ -289,11 +298,10 @@
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Copy SHA-256
-  var copyBtn = document.getElementById('copy-sha');
-  if (copyBtn) {
+  document.querySelectorAll('.copy-sha').forEach(function (copyBtn) {
     copyBtn.addEventListener('click', function () {
       var btn = this;
-      var text = document.getElementById('sha').textContent.trim();
+      var text = document.getElementById(btn.dataset.target).textContent.trim();
       function done() { btn.textContent = 'Скопировано'; setTimeout(function () { btn.textContent = 'Копировать'; }, 2000); }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done, function () { btn.textContent = 'Не вышло'; });
@@ -301,7 +309,7 @@
         btn.textContent = 'Не вышло';
       }
     });
-  }
+  });
 
   // Reveal on scroll
   var items = document.querySelectorAll('.reveal');
