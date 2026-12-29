@@ -1,11 +1,11 @@
 {
-  "version": "0.1.72",
-  "notes": "Первый запуск стал простым: Clarion AI уже встроен и подключается сам, вход в аккаунт и API-ключ не нужны. Если Windows Defender удаляет Clarion, в настройках появилась кнопка, которая добавляет папку Clarion в исключения антивируса.",
-  "pub_date": "2026-12-28T19:42:39Z",
+  "version": "0.1.73",
+  "notes": "Git теперь прямо в нижней панели чата: ветка и число изменённых файлов рядом с папкой проекта, по клику меню с выбором ветки, новой веткой, коммитом, pull и push. Кружок контекста справа чистый, без цифры: точные числа токенов открываются по клику. Карточки инструментов стали короче, без сырых аргументов, а агент получил новый промт и доводит задачи до конца упорнее.",
+  "pub_date": "2026-12-29T09:45:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekgrZG5heGVzUEJud2tuU1pIZzVlRnUxclo3VE9jQlZDWlE3cGtHR09KMGIyTXIzN0tNTm5vY0RaMGIyRmg1ejdlcXA2aGVRbDJ1WHo4b1U4Rnh2SXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDg2OTU5CWZpbGU6Q2xhcmlvbl8wLjEuNzJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43MgpNL2lKVlp4R3VQb2ZOM2pNNldaMlN1c0JzSlA4b0VrNjZlQkdOQkY4M2kyS2dzMWRtN2hvMTIwMEl0RDZIdWJzR0NmK0NZQ3N6SU5jRGVtdDhOU3RDQT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekFIK1oxQk1zejRlU0E4TUd6Y3lZVnBVeHRIQTJtcFUwUG8vZHR3Q3ZiM0FZaDMzS2ZmSUVTNVJoS2RjSkoyNTR5c1BuVENzeE9DQkRCcU5sNmw0N1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM3NTUxCWZpbGU6Q2xhcmlvbl8wLjEuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43Mwp1dFZtaVhERzdKZEFZU3g4TXFab2hOTFNSMloySFRVeGtwb2xSMVpXZzZvVkpkSmlYZVNSVmtUOHV4cUpRaVRyd0h6aThVelBlWjluU2Nkajgya25EUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.73_x64-setup.exe"
     }
   }
 }
