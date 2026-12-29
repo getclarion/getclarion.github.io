@@ -1,11 +1,11 @@
 {
-  "version": "0.1.73",
-  "notes": "Git теперь прямо в нижней панели чата: ветка и число изменённых файлов рядом с папкой проекта, по клику меню с выбором ветки, новой веткой, коммитом, pull и push. Кружок контекста справа чистый, без цифры: точные числа токенов открываются по клику. Карточки инструментов стали короче, без сырых аргументов, а агент получил новый промт и доводит задачи до конца упорнее.",
-  "pub_date": "2026-12-29T09:45:52Z",
+  "version": "0.1.74",
+  "notes": "Голосовой ввод: надиктуйте сообщение микрофоном прямо в поле ввода, распознавание локальное и быстрое, аудио никуда не отправляется. Когда агенту нужен ваш выбор, он показывает панель с вариантами-кнопками вместо списка текстом. Настройки переделаны: 11 разделов с поиском, антивирус и подтверждения переехали в «Безопасность». Интерфейс стал быстрее и меньше лагает, время сброса дневного лимита теперь видно, пустые ответы починены.",
+  "pub_date": "2026-12-29T20:07:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekFIK1oxQk1zejRlU0E4TUd6Y3lZVnBVeHRIQTJtcFUwUG8vZHR3Q3ZiM0FZaDMzS2ZmSUVTNVJoS2RjSkoyNTR5c1BuVENzeE9DQkRCcU5sNmw0N1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTM3NTUxCWZpbGU6Q2xhcmlvbl8wLjEuNzNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43Mwp1dFZtaVhERzdKZEFZU3g4TXFab2hOTFNSMloySFRVeGtwb2xSMVpXZzZvVkpkSmlYZVNSVmtUOHV4cUpRaVRyd0h6aThVelBlWjluU2Nkajgya25EUT09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekJkcTVYVDFaT0RQaHN1REh4bE0xSGJ3OXpaTmNxc25pVGE3WFNEUUUwRzREeHlhYytaNjVQRFd6VkVLYWpMQnJNNHR0Rm91bHE4VVI2WkhRYU83S2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc0ODQ5CWZpbGU6Q2xhcmlvbl8wLjEuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43NAp1YklVVEdLYW01MkhwL0MvTUVTRkxlUExiZnc2MXNSUVQ4Sk52M2V1d3htdVFXaW1kV01YUE41aFBxSEludmtzSjRoNVVCbG40bWg4eDhCWUtVWC9Cdz09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.74_x64-setup.exe"
     }
   }
 }
