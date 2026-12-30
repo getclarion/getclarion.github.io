@@ -1,11 +1,11 @@
 {
-  "version": "0.1.74",
-  "notes": "Голосовой ввод: надиктуйте сообщение микрофоном прямо в поле ввода, распознавание локальное и быстрое, аудио никуда не отправляется. Когда агенту нужен ваш выбор, он показывает панель с вариантами-кнопками вместо списка текстом. Настройки переделаны: 11 разделов с поиском, антивирус и подтверждения переехали в «Безопасность». Интерфейс стал быстрее и меньше лагает, время сброса дневного лимита теперь видно, пустые ответы починены.",
-  "pub_date": "2026-12-29T20:07:29Z",
+  "version": "0.1.76",
+  "notes": "Настройки доработаны: девять разделов, поиск ведёт прямо к нужной строке, опасные действия подтверждаются прямо в окне. Инструменты сгруппированы, есть кнопки «Все», «Только чтение» и «Ни одного». В голосовых настройках — проверка микрофона и возможность скрыть его кнопку в поле ввода. Отключение Clarion AI сразу переключает на локального провайдера. Интерфейс прежний: пробный редизайн откатили, новые настройки сохранили.",
+  "pub_date": "2026-12-30T12:17:41Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekJkcTVYVDFaT0RQaHN1REh4bE0xSGJ3OXpaTmNxc25pVGE3WFNEUUUwRzREeHlhYytaNjVQRFd6VkVLYWpMQnJNNHR0Rm91bHE4VVI2WkhRYU83S2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc0ODQ5CWZpbGU6Q2xhcmlvbl8wLjEuNzRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43NAp1YklVVEdLYW01MkhwL0MvTUVTRkxlUExiZnc2MXNSUVQ4Sk52M2V1d3htdVFXaW1kV01YUE41aFBxSEludmtzSjRoNVVCbG40bWg4eDhCWUtVWC9Cdz09Cg==",
-      "url": "https://getclarion.github.io/updates/Clarion_0.1.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUkNyOEM1dkk2ekl4dVh3UlRrT2xtV2kvVFpSRTQyci9TUldTaG9DV3lSd0ZuTDJzQnhldmowcEJ6NmxFaGsxOVhGSjhLWDVGQ3Rid0laRDBBWXhCbFhqN2RTaWk1U0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjMyOTMzCWZpbGU6Q2xhcmlvbl8wLjEuNzZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43Ngo3U2NxL2RmMU94NDRyMkVhNkxTdjNTTVBDeTFRVnpWTDVyRUVtNXY1MW9va2Z4ZitiTnZnUzNDZWVFUWROQjdjNXlidkFzY1hjalNhbG9yV3dIcm9CUT09Cg==",
+      "url": "https://getclarion.github.io/updates/Clarion_0.1.76_x64-setup.exe"
     }
   }
 }
